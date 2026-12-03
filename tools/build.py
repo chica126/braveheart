@@ -232,6 +232,13 @@ def process_body(a, R):
     for tb in body.find_all("table"):
         w = soup.new_tag("div", attrs={"class": "tbl-wrap"}); tb.wrap(w)
     out = "".join(str(c) for c in body.contents)
+    out = re.sub(r"Dengan investasi Rp\s?[\d\.]+,\s*", "Dengan satu pemeriksaan singkat, ", out)
+    if "calcium" in a["slug"]:
+        promo = ('<aside class="callout" style="background:var(--purple-soft);border-color:#E6D5EB"><i class="ph-fill ph-tag" aria-hidden="true" style="color:var(--purple)"></i>'
+                 '<div class="cb"><p class="title-2">Promo Cek Calcium Score Rp475.000</p><p class="body-6 muted">Harga normal Rp3.500.000. Termasuk konsultasi dokter umum, hasil dijelaskan dokter, dan gratis biaya administrasi. '
+                 'Berlaku hingga 31 Desember 2026 di BraveHeart Center, Brawijaya Hospital Saharjo, khusus pembayaran pribadi, dan tidak untuk pasien yang sudah pasang ring atau bypass.</p>'
+                 '<a class="btn btn-primary" href="%s" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i><span>Jadwalkan sekarang</span></a></div></aside>' % CALCIUM_LINK)
+        out = promo + out
     return out, toc
 
 def art_card(a, R, cls="art reveal-item"):
@@ -544,35 +551,34 @@ def build_services():
 # ================================================================== HOME
 PACKAGES = [
  ("USG Screening Vascular", "Rp650.000", "braveheart-usgvascular", "pkg-usg-vascular", "Skrining"),
- ("BraveHeart Screening", "Rp1.500.000", "braveheart-screeningawal", "pkg-braveheart-screening", "Skrining"),
  ("Screening Jantung Bayi dan Anak", "Rp1.800.000", "braveheart-screening", "pkg-jantung-anak", "Skrining anak"),
  ("Pre Participation Screening", "Rp1.899.000", "braveheart-prescreening", "pkg-pre-participation", "Olahraga"),
- ("Medical Check Up Healthy Heart Platinum", "Rp4.500.000", "braveheart-mcu-healthyheart", "pkg-healthy-heart", "Medical check up"),
- ("Medical Check Up Healthy Heart Diamond", "Rp6.500.000", "braveheart-mcu-healthyheart", "pkg-healthy-heart", "Medical check up"),
- ("Medical Check Up Heart dan Vascular Silver", "Rp8.500.000", "braveheart-mcu-vascular", "pkg-heart-vascular", "Medical check up"),
- ("Medical Check Up Heart dan Vascular Gold", "Rp13.500.000", "braveheart-vasuclargold", "pkg-heart-vascular", "Medical check up"),
+ ("Medical Check Up Healthy Heart (Platinum dan Diamond)", "Rp4.500.000 sampai Rp6.500.000", "braveheart-mcu-healthyheart", "pkg-healthy-heart", "Medical check up"),
+ ("Medical Check Up Heart dan Vascular (Silver dan Gold)", "Rp8.500.000 sampai Rp13.500.000", "braveheart-mcu-vascular", "pkg-heart-vascular", "Medical check up"),
  ("Ablasi Atrial Fibrilasi PFA dan 3D Mapping", "Rp299.000.000", "braveheart-af", "pkg-ablasi-af", "Paket tindakan"),
 ]
-CALCIUM_IMG = "https://brawijayahospital.com/api/proxy?service=internal&path=assets/1739f29f-944c-4c57-a553-342ad2893593&format=webp&width=1200"
+
+CALCIUM_LINK = "https://app.linktochat.id/lp/braveheart-calcium-score"
 
 def packages_html():
-    REMOTE.append(("images/packages/pkg-calcium-score.webp", CALCIUM_IMG))
-    feat = '''<article class="pkg feat reveal-item">
-  <div class="pkg-img">%s</div>
+    feat = '''<article class="pkg feat reveal-item" id="calcium-score">
+  <a class="pkg-img" href="%s" target="_blank" rel="noopener" aria-label="Jadwalkan Cek Calcium Score via WhatsApp" style="display:block">%s</a>
   <div class="pkg-body">
-    <span class="pkg-badge">Promo 20 Tahun Brawijaya</span>
-    <h3 class="heading-6">Pemeriksaan Calcium Score Jantung</h3>
-    <p class="body-6 muted">CT Scan untuk mengukur kalsium pada plak pembuluh koroner, sebagai salah satu indikator risiko penyakit jantung koroner.</p>
-    <p><span class="heading-5">Rp375.000</span> <span class="body-6 pkg-old">Rp1.000.000</span></p>
+    <span class="pkg-badge">Promo hingga 31 Desember 2026</span>
+    <h3 class="heading-5">Cek Calcium Score: ketahui kondisi jantung sebelum gejala muncul</h3>
+    <p class="body-6 muted">Serangan jantung bisa terjadi tanpa gejala. Pemeriksaan Calcium Score mengukur penumpukan kalsium di pembuluh koroner, sehingga risiko penyakit jantung koroner dapat dikenali lebih awal.</p>
+    <p><span class="heading-4">Rp475.000</span> <span class="body-5 pkg-old">Rp3.500.000</span></p>
     <ul class="pkg-terms">
-      <li><i class="ph ph-check" aria-hidden="true"></i>Cepat dan non invasif, tanpa suntikan kontras</li>
-      <li><i class="ph ph-check" aria-hidden="true"></i>Paparan radiasi rendah</li>
-      <li><i class="ph ph-info" aria-hidden="true"></i>Berlaku hingga 31 Desember 2026 di Saharjo, Taman Mini, Depok, dan Tangerang. Belum termasuk konsultasi dokter.</li>
+      <li><i class="ph-fill ph-check-circle" aria-hidden="true"></i>Pemeriksaan Calcium Score tanpa suntik cairan kontras</li>
+      <li><i class="ph-fill ph-check-circle" aria-hidden="true"></i>Hasil langsung dibaca dan dijelaskan dokter</li>
+      <li><i class="ph-fill ph-check-circle" aria-hidden="true"></i>Termasuk konsultasi dokter umum</li>
+      <li><i class="ph-fill ph-check-circle" aria-hidden="true"></i>Gratis biaya administrasi</li>
     </ul>
-    %s
+    <p class="caption-2 muted"><i class="ph ph-map-pin" aria-hidden="true"></i> BraveHeart Center, Brawijaya Hospital Saharjo</p>
+    <div class="pkg-sk caption-5 muted"><p class="caption-3">Syarat dan ketentuan</p><ul><li>Promo berlaku hingga 31 Desember 2026.</li><li>Tidak berlaku bagi pasien yang sudah menjalani pasang ring (PCI) atau bypass (CABG).</li><li>Khusus pembayaran pribadi.</li></ul></div>
+    <a class="btn btn-primary" href="%s" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i><span>Jadwalkan sekarang</span></a>
   </div>
-</article>''' % (img("images/packages/pkg-calcium-score.webp", "Promo pemeriksaan Calcium Score Rp375.000", CALCIUM_IMG, w=1200, h=468),
-                 btn("Pesan calcium score", watext="Halo BraveHeart Care, saya ingin memesan Pemeriksaan Calcium Score Jantung (promo Rp375.000). Mohon informasi jadwalnya.", cls="btn btn-primary btn-sm"))
+</article>''' % (CALCIUM_LINK, img("images/packages/pkg-calcium-score.jpg", "Promo Cek Calcium Score BraveHeart Rp475.000, termasuk konsultasi dokter umum", None, w=1080, h=1080), CALCIUM_LINK)
     out = [feat]
     for name, price, slug, key, tag in PACKAGES:
         out.append('''<article class="pkg reveal-item">
