@@ -152,7 +152,7 @@ def page(path, title, desc, main, schema=None, og_image="images/og-image.jpg", c
     </div>
   </div>
 </footer>
-<div class="mcta" id="mcta">{btn("Konsultasi via WhatsApp", lc="bravehear-homepage", cls="btn btn-primary btn-lg")}</div>
+<a class="wa-float" href="{E(DEFAULT_WA)}" data-lc="bravehear-homepage" target="_blank" rel="noopener" aria-label="Chat BraveHeart Care via WhatsApp"><i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i><span class="wa-label">Chat via WhatsApp</span></a>
 <script src="{R}assets/js/site.js?v={_ver("assets/js/site.js")}" defer></script>
 </body>
 </html>

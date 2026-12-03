@@ -568,3 +568,17 @@ footer{background:var(--cream);padding:var(--s800) 0 var(--s400)}
   .sg-head{padding:var(--s300) var(--s200) var(--s200)}
   .award-grid{grid-template-columns:1fr 1fr}
 }
+
+/* ============ Floating WhatsApp ============ */
+.wa-float{position:fixed;right:var(--s300);bottom:var(--s300);z-index:35;display:inline-flex;align-items:center;gap:var(--s75);height:56px;padding:0 var(--s300) 0 var(--s200);border-radius:9999px;background:var(--purple);color:#fff;text-decoration:none;font-size:16px;line-height:24px;font-weight:600;box-shadow:0 12px 32px rgba(17,17,17,0.22);transition:transform 300ms var(--ease),background-color 300ms var(--ease),box-shadow 300ms var(--ease);animation:waIn 600ms var(--ease) 400ms both}
+.wa-float i{font-size:28px}
+.wa-float:hover{background:var(--purple-ink);transform:translateY(-2px);box-shadow:0 16px 40px rgba(17,17,17,0.28)}
+.wa-float:active{transform:scale(0.98)}
+.wa-float:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+@keyframes waIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.nav-open .wa-float{opacity:0;pointer-events:none}
+@media (max-width:640px){
+  .wa-float{right:var(--s200);bottom:var(--s200);width:56px;padding:0;justify-content:center}
+  .wa-float .wa-label{display:none}
+}
+@media (prefers-reduced-motion:reduce){.wa-float{animation:none}}

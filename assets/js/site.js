@@ -56,14 +56,6 @@
     }
   }
 
-  /* sticky mobile CTA */
-  var mcta=$('#mcta'), firstSec=$('main > section'), fin=$('.final');
-  if(hasIO && mcta && firstSec){
-    var heroOut=false, finIn=false, sync=function(){ mcta.classList.toggle('show', heroOut && !finIn); };
-    new IntersectionObserver(function(es){ heroOut=!es[0].isIntersecting; sync(); }).observe(firstSec);
-    if(fin) new IntersectionObserver(function(es){ finIn=es[0].isIntersecting; sync(); }).observe(fin);
-  }
-
   /* doctor filter (doctor directory page) */
   var grid=$('#doc-grid');
   if(grid && $('[data-filter-loc]')){
