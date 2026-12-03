@@ -578,7 +578,7 @@ def packages_html():
     <div class="pkg-sk caption-5 muted"><p class="caption-3">Syarat dan ketentuan</p><ul><li>Promo berlaku hingga 31 Desember 2026.</li><li>Tidak berlaku bagi pasien yang sudah menjalani pasang ring (PCI) atau bypass (CABG).</li><li>Khusus pembayaran pribadi.</li></ul></div>
     <a class="btn btn-primary" href="%s" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i><span>Jadwalkan sekarang</span></a>
   </div>
-</article>''' % (CALCIUM_LINK, img("images/packages/pkg-calcium-score.jpg", "Promo Cek Calcium Score BraveHeart Rp475.000, termasuk konsultasi dokter umum", None, w=1080, h=1080), CALCIUM_LINK)
+</article>''' % (CALCIUM_LINK, img("images/packages/pkg-calcium-score.jpg", "Promo Cek Calcium Score BraveHeart Rp475.000, termasuk konsultasi dokter umum", None, w=1080, h=1080, lazy=False), CALCIUM_LINK)
     out = [feat]
     for name, price, slug, key, tag in PACKAGES:
         out.append('''<article class="pkg reveal-item">

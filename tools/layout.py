@@ -1,10 +1,16 @@
 # -*- coding: utf-8 -*-
 """Shared page shell: head, nav, footer, sticky CTA. Every page is built with page()."""
-import html, json, urllib.parse
+import html, json, urllib.parse, os, hashlib
 
 BASE = "https://chica126.github.io/braveheart/"
 WA_NUM = "6287714425196"
 E = html.escape
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def _ver(rel):
+    try:
+        return hashlib.md5(open(os.path.join(_ROOT, rel), "rb").read()).hexdigest()[:8]
+    except OSError:
+        return "1"
 
 def wa(text):
     return "https://api.whatsapp.com/send?phone=%s&text=%s" % (WA_NUM, urllib.parse.quote(text))
@@ -82,7 +88,7 @@ def page(path, title, desc, main, schema=None, og_image="images/og-image.jpg", c
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css">
-<link rel="stylesheet" href="{R}assets/css/site.css">
+<link rel="stylesheet" href="{R}assets/css/site.css?v={_ver("assets/css/site.css")}">
 {extra_head}{ld}
 </head>
 <body class="no-js">
@@ -147,7 +153,7 @@ def page(path, title, desc, main, schema=None, og_image="images/og-image.jpg", c
   </div>
 </footer>
 <div class="mcta" id="mcta">{btn("Konsultasi via WhatsApp", lc="bravehear-homepage", cls="btn btn-primary btn-lg")}</div>
-<script src="{R}assets/js/site.js" defer></script>
+<script src="{R}assets/js/site.js?v={_ver("assets/js/site.js")}" defer></script>
 </body>
 </html>
 '''
@@ -161,3 +167,5 @@ def crumbs_html(R, items):
         else:
             out.append('<span aria-current="page">%s</span>' % E(l))
     return '<nav class="crumbs caption-2" aria-label="Breadcrumb">%s</nav>' % '<i class="ph ph-caret-right" aria-hidden="true"></i>'.join(out)
+
+# ASSET_V: css/js diberi ?v=hash agar browser selalu memuat versi terbaru
