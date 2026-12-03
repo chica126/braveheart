@@ -1,27 +1,38 @@
-# BraveHeart Cardiovascular Center — revamp (GitHub Pages)
+# BraveHeart Cardiovascular Center — situs baru (GitHub Pages)
 
-Versi baru beranda braveheart.co.id. Statis, tanpa build step. Booking tetap via WhatsApp (linktochat).
+Tayang di https://chica126.github.io/braveheart/ (repo github.com/chica126/braveheart). Statis, booking tetap via WhatsApp (linktochat).
 
-## Isi folder
-- `index.html` — beranda (CSS dan JS inline)
-- `404.html`, `legal.html` — halaman 404 dan placeholder kebijakan privasi / syarat
-- `images/` — logo, ikon, award, logo asuransi, foto luar kota (disalin dari repo `pci`)
-- `download-images.ps1` / `download-images.sh` — unduh foto dokter, paket, artikel dari braveheart.co.id ke `images/`
-- `image-manifest.csv` — sumber asli tiap gambar yang diunduh
-
-## Cara pakai
-1. Dari folder ini, jalankan sekali:
-   - Windows: `powershell -ExecutionPolicy Bypass -File download-images.ps1`
-   - macOS / Linux / Git Bash: `bash download-images.sh`
-   Sebelum diunduh pun halaman tetap tampil: setiap gambar otomatis memakai URL braveheart.co.id sebagai cadangan.
-2. Buat repo `braveheart` di GitHub, push isi folder ini, aktifkan Pages (branch `main`, root).
-   URL: https://chica126.github.io/braveheart/ (repo github.com/chica126/braveheart).
-
-## Sebelum pindah ke domain utama
-- Hapus `<meta name="robots" content="noindex, nofollow">` di index.html (sengaja dipasang agar versi GitHub tidak bersaing dengan braveheart.co.id).
-- Isi `legal.html` dengan teks resmi Legal.
-- Pasang GA4 / Meta Pixel bila perlu, lalu tambahkan cookie consent.
+## Struktur
+- `index.html` — beranda
+- `layanan/` — 10 halaman layanan, dikelompokkan menjadi 3 kelompok
+- `dokter/` — direktori dokter dengan filter lokasi/bidang + 22 halaman profil (jadwal, keahlian, pendidikan, riset)
+- `artikel/` — hub artikel (cari + topik) + 67 artikel dan berita hasil migrasi dari braveheart.co.id
+- `assets/css/site.css`, `assets/js/site.js` — gaya dan skrip bersama
+- `sitemap.xml`, `robots.txt`, `llms.txt` (ringkasan situs untuk mesin jawaban AI), `redirect-map.csv` (URL lama ke URL baru)
+- `tools/` — generator situs. Jangan edit HTML hasil build secara manual; ubah sumbernya lalu build ulang.
 
 ## Mengubah konten
-- Dokter: cari `class="doc reveal-item"` di index.html. `data-loc` (saharjo antasari taman-mini depok tangerang) dan `data-group` (kardiologi bedah anak) mengatur filter.
-- Link WhatsApp: tombol dengan `data-lc="slug"` otomatis diarahkan ke `app.linktochat.id/api/pr/<slug>` (atribusi lead sama seperti situs lama). Tanpa `data-lc` = link WhatsApp langsung.
+| Yang diubah | File |
+|---|---|
+| Kelompok dan isi halaman layanan, data dokter (slug, bidang, lokasi, slug linktochat), kluster/ringkasan/FAQ/gambar artikel | `tools/content.py` |
+| Beranda (urutan section, teks tetap) | `tools/home_tpl.html` |
+| Paket check up, lokasi, FAQ beranda, penghargaan | `tools/build.py` (bagian HOME) |
+| Header, footer, meta tag | `tools/layout.py` |
+
+Lalu jalankan dari folder repo: `python3 tools/build.py`
+
+## Mengambil ulang konten dari braveheart.co.id
+```
+powershell -ExecutionPolicy Bypass -File tools\fetch-source.ps1
+python3 tools/parse_source.py
+python3 tools/build.py
+```
+Folder `_source/` tidak ikut di-push (.gitignore).
+
+## Gambar
+`download-images.ps1` mengunduh gambar yang belum tersedia lokal (foto Unsplash pengganti gambar AI, banner calcium score). Sebelum diunduh, halaman memakai URL aslinya sebagai cadangan.
+
+## Sebelum pindah ke domain utama
+- Hapus `<meta name="robots" content="noindex, nofollow">` di `tools/layout.py`, ganti `BASE`, lalu build ulang.
+- Pasang 301 redirect sesuai `redirect-map.csv`.
+- Isi `legal.html` dengan teks resmi Legal.

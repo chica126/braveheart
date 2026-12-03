@@ -1,0 +1,108 @@
+# BraveHeart Cardiovascular Center, Brawijaya Hospital
+
+> Pusat layanan jantung dan pembuluh darah Brawijaya Hospital. Pusat tindakan di Brawijaya Hospital Saharjo Lantai 8, Jl. Dr. Saharjo No. 199, Jakarta Selatan. Konsultasi juga di Antasari, Taman Mini, Depok, dan Tangerang. Janji temu via WhatsApp +62 877 1442 5196. Gawat darurat: Call Center 24/7 150160.
+
+## Layanan
+- [Kardiologi klinis](https://chica126.github.io/braveheart/layanan/clinical-cardiology-services/): Konsultasi, diagnosis, dan pengelolaan jangka panjang penyakit jantung beserta faktor risikonya.
+- [Pencitraan jantung dan ekokardiografi](https://chica126.github.io/braveheart/layanan/cardiac-imaging-echocardiography/): Ekokardiografi termasuk TEE, CT calcium score, dan pencitraan lain untuk diagnosis yang akurat.
+- [Rehabilitasi jantung dan kardiologi olahraga](https://chica126.github.io/braveheart/layanan/cardiac-rehabilitation-sport-cardiology/): Program latihan terpantau setelah tindakan jantung, dan skrining jantung bagi pegiat olahraga.
+- [Pasang ring jantung (High Quality PCI)](https://chica126.github.io/braveheart/layanan/high-quality-pci/): Membuka pembuluh jantung yang menyempit, dipandu kamera mini di dalam pembuluh (IVUS dan OCT).
+- [Aritmia dan terapi alat](https://chica126.github.io/braveheart/layanan/arrhythmia-device-therapy/): Penanganan gangguan irama jantung: Holter, ablasi dengan pemetaan 3D, hingga alat pacu jantung.
+- [Intervensi struktural jantung](https://chica126.github.io/braveheart/layanan/structural-cardiac-intervention/): Perbaikan katup dan kelainan struktur jantung melalui kateter, misalnya TAVI.
+- [Intervensi perifer dan vaskular](https://chica126.github.io/braveheart/layanan/peripheral-vascular-intervention/): Penanganan sumbatan pembuluh darah di luar jantung, aneurisma aorta, dan trombosis vena dalam.
+- [Bedah jantung dewasa dan anak](https://chica126.github.io/braveheart/layanan/adult-cardiac-surgery/): Bypass koroner (CABG) dan bedah katup, termasuk teknik minim sayatan (MICS).
+- [Bedah jantung bawaan](https://chica126.github.io/braveheart/layanan/congenital-heart-surgery/): Koreksi kelainan jantung bawaan pada bayi, anak, hingga dewasa.
+- [Kardiologi anak](https://chica126.github.io/braveheart/layanan/pediatric-cardiology/): Skrining dan penanganan penyakit jantung pada bayi dan anak oleh konsultan jantung anak.
+
+## Dokter
+- [Dr. dr. Todung Donald Aposan Silalahi, Sp.PD-KKV, FINASIM, FICA, FAPSIC, FACC, FSCAI](https://chica126.github.io/braveheart/dokter/todung-silalahi/): Konsultan Kardiologi Intervensi, Saharjo
+- [dr. William Makdinata, Sp.BTKV, Subsp.VE (K), FIATCVS, FICS](https://chica126.github.io/braveheart/dokter/william-makdinata/): Konsultan Bedah Vaskular dan Endovaskular, Saharjo
+- [dr. Vienna Rossimarina, Sp.JP (K)](https://chica126.github.io/braveheart/dokter/vienna-rossimarina/): Konsultan Kardiologi Intervensi dan Perawatan Intensif Kardiovaskular, Saharjo
+- [Dr. dr. Winda Azwani, Sp.A (K)](https://chica126.github.io/braveheart/dokter/winda-azwani/): Konsultan Jantung Anak, Saharjo
+- [dr. Arindya Rezeki, Sp.JP](https://chica126.github.io/braveheart/dokter/arindya-rezeki/): Dokter Spesialis Kardiologi Umum, Saharjo
+- [dr. Anas Alatas, SpAn-KAKV](https://chica126.github.io/braveheart/dokter/anas-alatas/): Spesialis Anestesiologi, Konsultan Kardiovaskular, Saharjo
+- [Dr. dr. Budi Rahmat, SpBTKV, Subsp.JPK(K)](https://chica126.github.io/braveheart/dokter/budi-rahmat/): Konsultan Bedah Jantung Pediatrik dan Kongenital, Saharjo
+- [dr. Lira Firiana, Sp.JP, Subsp.P.R.Kv. (K)](https://chica126.github.io/braveheart/dokter/lira-firiana/): Konsultan Prevensi dan Rehabilitasi Kardiovaskular, Saharjo
+- [dr. Anisa Rahmadhany, Sp.A, Subsp.Kardio](https://chica126.github.io/braveheart/dokter/anisa-rahmadhany/): Konsultan Jantung Anak, Saharjo
+- [dr. Ankri Hakam, Sp.BTKV, FIATCVS](https://chica126.github.io/braveheart/dokter/ankri-hakam/): Dokter Spesialis Bedah Kardiotoraks dan Vaskular, Saharjo
+- [dr. Rr. Pasati Lintangella, Sp.BTKV](https://chica126.github.io/braveheart/dokter/pasati-lintangella/): Spesialis Bedah Toraks, Kardiak, dan Vaskular, Saharjo
+- [dr. Markz Roland Mulia Pargomgom Sinurat, Sp.JP (K), FIHA](https://chica126.github.io/braveheart/dokter/markz-sinurat/): Konsultan Jantung dan Pembuluh Darah, Intervensi Vaskular, Saharjo
+- [dr. Kurniawan Prakoso, Sp.JP](https://chica126.github.io/braveheart/dokter/kurniawan-prakoso/): Dokter Spesialis Jantung dan Pembuluh Darah, Saharjo, Antasari
+- [dr. Jetty Sedyawan, Sp.JP](https://chica126.github.io/braveheart/dokter/jetty-sedyawan/): Konsultan Kardiologi Intervensi, Antasari
+- [dr. Sarah Rafika Nursyirwan, Sp.A (K)](https://chica126.github.io/braveheart/dokter/sarah-nursyirwan/): Konsultan Jantung Anak, Antasari
+- [dr. M. Harris, Sp.JP (K)](https://chica126.github.io/braveheart/dokter/m-harris/): Konsultan Kardiologi Intervensi, Taman Mini
+- [dr. Marulam M. Panggabean, Sp.PD, Subsp.KV, Sp.JP](https://chica126.github.io/braveheart/dokter/marulam-panggabean/): Konsultan Kedokteran Kardiovaskular, Taman Mini
+- [Dr. dr. Ismail Dilawar, Sp.BTKV, Subsp. JD (K)](https://chica126.github.io/braveheart/dokter/ismail-dilawar/): Konsultan Bedah Toraks dan Kardiovaskular, Taman Mini
+- [Dr. dr. Lies Dina Liastuti, Sp.JP, Subsp.Eko. (K)](https://chica126.github.io/braveheart/dokter/lies-dina-liastuti/): Konsultan Ekokardiografi, Taman Mini
+- [Dr. dr. Eka Ginanjar, MARS, Sp.PD, Subsp.KV](https://chica126.github.io/braveheart/dokter/eka-ginanjar/): Konsultan Kardiologi Intervensi, Taman Mini
+- [dr. Laurent Febrilia Yuwono, Sp.JP, FIHA](https://chica126.github.io/braveheart/dokter/laurent-yuwono/): Konsultan Kardiologi Intervensi, Tangerang
+- [dr. Baginda Asyraf Hasibuan, M.Ked(Cardio), Sp.JP](https://chica126.github.io/braveheart/dokter/baginda-hasibuan/): Dokter Spesialis Jantung dan Pembuluh Darah, Depok
+
+## Artikel
+- [Bugar Bukan Berarti Jantung Pasti Sehat: Mengapa Masalah Jantung Bisa Terjadi Saat Berolahraga?](https://chica126.github.io/braveheart/artikel/mengapa-masalah-jantung-bisa-terjadi-saat-berolahraga/)
+- [Atrial Fibrilasi: Gangguan Irama Jantung yang Sering Tidak Disadari](https://chica126.github.io/braveheart/artikel/atrial-fibrilasi-gangguan-irama-jantung-yang-sering-tidak-disadari/)
+- [Ada Sumbatan Jantung, Harus Pasang Ring atau Bypass? Ini Penjelasannya](https://chica126.github.io/braveheart/artikel/pasang-ring-jantung-atau-bypass/)
+- [Bypass Tanpa Belah Dada (MICS CABG): Operasi Jantung Modern dengan Pemulihan Lebih Cepat](https://chica126.github.io/braveheart/artikel/bypass-tanpa-belah-dada-mics-cabg/)
+- [Layanan Jantung Terintegrasi dan Berkualitas di BraveHeart Brawijaya Saharjo](https://chica126.github.io/braveheart/artikel/layanan-jantung-terintegrasi-dan-berkualitas-di-braveheart-brawijaya-saharjo/)
+- [BraveHeart Brawijaya Hospital Gelar Cardiac Forum Jakarta 2025: Dorong Indonesia Jadi Pusat Layanan Jantung Regional](https://chica126.github.io/braveheart/artikel/braveheart-brawijaya-hospital-gelar-cardiac-forum-jakarta-2025/)
+- [Brawijaya Hospital Kenalkan Layanan Terbaru dalam Partner Gathering 2025](https://chica126.github.io/braveheart/artikel/ingin-menjadi-yang-terbaik-bagi-industri-kesehatan-brawijaya-hospital-kenalkan-layanan-terbaru/)
+- [TAVI: Step by Step Operasi Katup Tanpa Sayatan Besar](https://chica126.github.io/braveheart/artikel/tavi-step-by-step-operasi-katup-tanpa-sayatan-besar/)
+- [Kapan Bisa Mulai Olahraga Setelah Pasang Ring Jantung?](https://chica126.github.io/braveheart/artikel/kapan-bisa-mulai-olahraga-setelah-pasang-ring-jantung/)
+- [Perbedaan MICS dan Bedah Jantung Terbuka: Mana yang Lebih Baik untuk Pasien?](https://chica126.github.io/braveheart/artikel/perbedaan-mics-vs-bedah-jantung-terbuka/)
+- [Apakah Setelah Kateterisasi Jantung Harus Pasang Ring? Ini Penjelasan Lengkapnya](https://chica126.github.io/braveheart/artikel/apakah-setelah-kateterisasi-jantung-harus-pasang-ring-ini-penjelasan-lengkapny/)
+- [Proses CAG (Coronary Angiography): Langkah Penting untuk Menjaga Kesehatan Jantung](https://chica126.github.io/braveheart/artikel/proses-cag-coronary-angiography-langkah-penting-untuk-menjaga-kesehatan-jantung/)
+- [Ruam Jantung pada Bayi Baru Lahir: Waspadai Tanda Kelainan Jantung Bawaan](https://chica126.github.io/braveheart/artikel/ruam-jantung-pada-bayi-baru-lahir-waspadai-tanda-kelainan-jantung-bawaan/)
+- [Mengapa Hipertensi Memicu Penyakit Jantung Koroner (PJK)?](https://chica126.github.io/braveheart/artikel/mengapa-hipertensi-memicu-penyakit-jantung-koroner-pjk/)
+- [Makanan Untuk Jantung Sehat](https://chica126.github.io/braveheart/artikel/makanan-untuk-jantung-sehat/)
+- [Angiografi dan Angioplasti: Apa Bedanya?](https://chica126.github.io/braveheart/artikel/angiografi-vs-angioplasti/)
+- [Alat Kecil, Dampak Besar: Bagaimana AED Menyelamatkan Korban Henti Jantung Mendadak](https://chica126.github.io/braveheart/artikel/alat-kecil-dampak-besar-bagaimana-automated-external-defibrillator-aed-bisa-selamatkan-serangan-jantung-mendadak/)
+- [8 Tanda Anda Sebaiknya Memeriksakan Diri ke Dokter Jantung](https://chica126.github.io/braveheart/artikel/8-tanda-sebaiknya-anda-harus-ke-ahli-jantung/)
+- [Trombosis Vena Dalam atau Deep Vein Thrombosis (DVT): Bagaimana Bisa Terjadi?](https://chica126.github.io/braveheart/artikel/trombosis-vena-dalam-atau-deep-vein-thrombosis-dvt-bagaimana-bisa-terjadi/)
+- [Cek Calcium Score: Deteksi Dini Untuk Tenang dan Terlindungi](https://chica126.github.io/braveheart/artikel/cek-calcium-score-deteksi-dini-untuk-tenang-dan-terlindungi/)
+- [CABG (Bypass Koroner): Teknik Apa yang Sebenarnya Dilakukan?](https://chica126.github.io/braveheart/artikel/cabg-bypass-coroner-teknik-apa-yang-sebenarnya-dilakukan/)
+- [CABG (Coronary Artery Bypass Surgery): Solusi Penyumbatan Pembuluh Darah Jantung](https://chica126.github.io/braveheart/artikel/cabg-coronary-artery-bypass-urgery-solusi-penyumbatan-pembuluh-darah-jantung/)
+- [Tindakan Pada Penyakit Jantung Bocor Bayi dan Anak](https://chica126.github.io/braveheart/artikel/tindakan-pada-penyakit-jantung-bocor-bayi-dan-anak/)
+- [Gangguan Listrik Jantung: Ketika Irama Hidup Terganggu](https://chica126.github.io/braveheart/artikel/gangguan-listrik-jantung-ketika-irama-hidup-terganggu/)
+- [Mitos dan Fakta tentang Hipertensi yang Perlu Diketahui](https://chica126.github.io/braveheart/artikel/mitos-fakta-tentang-hipertensi-yang-perlu-kamu-ketahui/)
+- [Saya Hipertensi, Kapan Saya Boleh Berhenti Minum Obat?](https://chica126.github.io/braveheart/artikel/saya-hipertensi-kapan-saya-boleh-berhenti-minum-obat/)
+- [Hipertensi: True Silent Killer yang Menghantui](https://chica126.github.io/braveheart/artikel/hipertensi-true-silent-killer-yang-menghantui/)
+- [Periksa Kecocokan Obat Jantung dengan Pemeriksaan Genomik](https://chica126.github.io/braveheart/artikel/periksa-kecocokan-obat-jantung-dengan-pemeriksaan-genomik/)
+- [Pemeriksaan Genomik untuk Pencegahan Penyakit Jantung](https://chica126.github.io/braveheart/artikel/pemeriksaan-genomik-rahasia-pencegahan-penyakit-jantung/)
+- [Mengapa Kematian Mendadak Sering Terjadi pada Atlet?](https://chica126.github.io/braveheart/artikel/mengapa-kematian-mendadak-sering-terjadi-pada-atlet/)
+- [Kematian Mendadak Bisa Menyerang Siapa Saja](https://chica126.github.io/braveheart/artikel/tidak-pilih-pilih-kematian-mendadak-bisa-menyerang-siapa-saja/)
+- [Periksa Kolesterol: Seberapa Penting dan Apa Manfaatnya?](https://chica126.github.io/braveheart/artikel/periksa-kolesterol-seberapa-penting-dan-apa-manfaatnya/)
+- [Kolesterol Tinggi: Kapan Menjadi Berbahaya?](https://chica126.github.io/braveheart/artikel/kolesterol-tinggi-kapan-menjadi-berbahaya/)
+- [Treadmill Test: Mengungkap Kinerja Jantung untuk Deteksi Penyakit Jantung](https://chica126.github.io/braveheart/artikel/mengungkap-kinerja-jantung-treadmill-test-dalam-deteksi-penyakit-jantung/)
+- [Rehabilitasi Pasca Tindakan Jantung Membantu Meningkatkan Kualitas Hidup](https://chica126.github.io/braveheart/artikel/rehabilitasi-pasca-tindakan-jantung-membantu-meningkatkan-kualitas-hidup/)
+- [Enzim Jantung: Penanda Penting Kerusakan Sel Jantung](https://chica126.github.io/braveheart/artikel/enzim-jantung-marker-penting-penanda-kerusakan-sel-jantung/)
+- [Dukungan Sirkulasi pada Masalah Pompa Jantung: Intra Aortic Balloon Pump (IABP)](https://chica126.github.io/braveheart/artikel/support-sirkulasi-pada-masalah-pompa-jantung/)
+- [Mengapa Olahraga Membuat Jantung Sehat](https://chica126.github.io/braveheart/artikel/mengapa-olahraga-membuat-jantung-sehat/)
+- [Apakah Wanita Lebih Berisiko Sakit Jantung? Ketahui Faktanya](https://chica126.github.io/braveheart/artikel/wanita-lebih-berisiko-sakit-jantung-ketahui-faktanya/)
+- [CT Scan Jantung dan Calcium Score: Untuk Apa dan Kapan Dilakukan?](https://chica126.github.io/braveheart/artikel/ct-scan-jantung-dan-calcium-score-untuk-apa-dan-kapan-dilakukan/)
+- [CT Scan Jantung dan Calcium Score: Prosedur Singkat dengan Banyak Manfaat](https://chica126.github.io/braveheart/artikel/prosedur-singkat-sejuta-manfaat-ct-scan-jantung-dan-calcium-score/)
+- [MeNaRi (Meraba Nadi Sendiri): Sederhana tapi Bermanfaat](https://chica126.github.io/braveheart/artikel/menari-meraba-nadi-sendiri-sederhana-tapi-bermanfaat/)
+- [Bantuan Hidup Dasar: Langkah Bermakna yang Menyelamatkan](https://chica126.github.io/braveheart/artikel/bantuan-hidup-dasar-langkah-bermakna-yang-menyelamatkan/)
+- [Benarkah Sakit Jantung bisa Menyebabkan Stroke?](https://chica126.github.io/braveheart/artikel/benarkah-sakit-jantung-bisa-menyebabkan-stroke/)
+- [Gagal Jantung: Mengapa Terjadi dan Bagaimana Penanganannya?](https://chica126.github.io/braveheart/artikel/gagal-jantung-mengapa-terjadi-dan-bagaimana-penanganannya/)
+- [Pemulihan Setelah Pasang Ring Jantung: Kapan Boleh Beraktivitas Lagi?](https://chica126.github.io/braveheart/artikel/pemulihan-pasca-pci-kapan-pasien-boleh-beraktivitas-lagi/)
+- [Penyakit Jantung Bawaan (PJB): Diagnosis dan Pengobatan](https://chica126.github.io/braveheart/artikel/penyakit-jantung-bawaan-pjb-diagnosis-dan-pengobatan/)
+- [Jenis Penyakit Jantung Bawaan](https://chica126.github.io/braveheart/artikel/jenis-jenis-penyakit-jantung-bawaan/)
+- [Penyakit Jantung Bawaan (PJB): Gambaran, Gejala, dan Penyebab](https://chica126.github.io/braveheart/artikel/penyakit-jantung-bawaan-pjb-gambaran-gejala-dan-penyebab/)
+- [Yang Perlu Diketahui Seputar Kematian Mendadak](https://chica126.github.io/braveheart/artikel/kematian-mendadak/)
+- [Cek Kesehatan Jantung: Apa Saja dan Mulai dari Mana?](https://chica126.github.io/braveheart/artikel/cek-kesehatan-jantung-apa-saja-dan-mulai-darimana/)
+- [Hiperhidrosis: Keringat Berlebih Mengganggu Kualitas Hidup](https://chica126.github.io/braveheart/artikel/hiperhidrosis-keringat-berlebih/)
+- [Simpatektomi: Tindakan Singkat Atasi Keringat Berlebih](https://chica126.github.io/braveheart/artikel/simpatektomi-tindakan-singkat-atasi-keringat-berlebih/)
+- [Sinkop Karena Kelainan Jantung](https://chica126.github.io/braveheart/artikel/sinkop-karena-kelainan-jantung/)
+- [Ablasi pada Atrial Fibrilasi: Apa, Siapa, dan Kapan?](https://chica126.github.io/braveheart/artikel/ablasi-pada-atrial-fibrilasi-af-what-who-and-when/)
+- [Persiapan Pasang Ring Jantung](https://chica126.github.io/braveheart/artikel/persiapan-pasang-ring-jantung/)
+- [Sport Cardiology: Pre Participation Screening](https://chica126.github.io/braveheart/artikel/sport-cardiology-preparticipation-screening/)
+- [Ekokardiografi dan TEE: Jenis dan Indikasi](https://chica126.github.io/braveheart/artikel/lihat-lebih-jauh-ekokardiografi-dan-tee-jenis-dan-indikasi/)
+- [ALEKA (Alat Elektronik Kardiak Implan): Pacu Jantung untuk Bradikardia, Gagal Jantung, dan Pencegahan Kematian Mendadak](https://chica126.github.io/braveheart/artikel/aleka-alat-elektronik-kardiak-implant/)
+- [Penyakit Jantung Koroner: Penyebab dan Faktor Risiko](https://chica126.github.io/braveheart/artikel/penyakit-jantung-koroner/)
+- [Cek Kesehatan Jantung: Mengapa dan Siapa yang Perlu?](https://chica126.github.io/braveheart/artikel/cek-kesehatan-jantung-mengapa-dan-siapa-yang-perlu/)
+- [Apakah Diabetes Dapat Memicu Penyakit Jantung Koroner Tanpa Disadari?](https://chica126.github.io/braveheart/artikel/apakah-diabetes-diam-diam-menyebabkan-penyakit-jantung-koroner/)
+- [Memperbaiki Aorta yang Melebar dengan EVAR atau TEVAR](https://chica126.github.io/braveheart/artikel/menambal-pembuluh-besayang-robek-dengan-evar-atau-tevar/)
+- [Fast Track PCI: Pasang Ring Jantung dengan Pemulihan Lebih Singkat](https://chica126.github.io/braveheart/artikel/prosedur-pemasangan-ring-jantung-lebih-cepat-dengan-pemulihan-hanya-1-hari-fast-track-pci/)
+- [Minimally Invasive Cardiac Surgery (MICS) di BraveHeart](https://chica126.github.io/braveheart/artikel/minimally-invasive-cardiac-surgery-dapat-dilakukan-di-braveheart-cardiovascular-center/)
+- [Brawijaya Healthcare melalui Layanan Jantung Terpadu BraveHeart Mendapatkan Penghargaan CNBC Indonesia Award 2024](https://chica126.github.io/braveheart/artikel/brawijaya-healthcare-melalui-layanan-jantung-terpadu-braveheart-mendapatkan-penghargaan-cnbc-indonesia-award-2024/)
+- [High Quality PCI: Pasang Ring Jantung yang Lebih Presisi](https://chica126.github.io/braveheart/artikel/berkenalan-dengan-high-quality-pci/)

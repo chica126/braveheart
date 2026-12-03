@@ -1,44 +1,26 @@
-# Unduh gambar dari braveheart.co.id ke folder images\ (sekali saja). Jalankan dari folder repo:
+# Unduh gambar yang belum ada di folder images\ (aman dijalankan ulang).
 #   powershell -ExecutionPolicy Bypass -File download-images.ps1
 $ErrorActionPreference = 'Continue'
+$ProgressPreference = 'SilentlyContinue'
 New-Item -ItemType Directory -Force -Path images\doctors, images\packages, images\articles | Out-Null
 $list = @(
-  @("images\cathlab-saharjo.jpg", "https://braveheart.co.id/wp-content/uploads/2025/10/New-Advanced-Technology.jpg"),
-  @("images\cardiac-rehab.jpg", "https://braveheart.co.id/wp-content/uploads/2025/12/Cardiac-Rehab-hero.jpg"),
-  @("images\mics-cabg.jpg", "https://braveheart.co.id/wp-content/uploads/2025/06/MICS-CABG-illustration-e1749718807156-1024x663.jpg"),
-  @("images\doctors\todung-silalahi.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/Dr.-dr-Todung-Silalahi-SpPD-KKV-scaled-rmy7cbfxmp7qc6vm3f4450b3u5y5qe1qwcqscx4zb4.jpg"),
-  @("images\doctors\william-makdinata.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-William-Makdinata-Sp.BTKV-1-rsurdzpvwrwo8tzvbfir36pk0j9rznfv0g6z4tkpts.jpeg"),
-  @("images\doctors\vienna-rossimarina.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Vienna-Rossimarina-Sp.JPK_-scaled-rmy7cbfxmp7qc6vm3f4450b3u5y5qe1qwcqscx4zb4.jpg"),
-  @("images\doctors\winda-azwani.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Winda-Azwani-Sp.AK-tiny-rmy7cbfxmp7qc6vm3f4450b3u5y5qe1qwcqscx4zb4.jpg"),
-  @("images\doctors\arindya-rezeki.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Arindya-Rezeki-Sp.JP_-scaled-rmy7cbfxmp7qc6vm3f4450b3u5y5qe1qwcqscx4zb4.jpg"),
-  @("images\doctors\anas-alatas.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Anas-Alatas-SpAn-KAKV-1-rmy7cbfxmp7qc6vm3f4450b3u5y5qe1qwcqscx4zb4.jpg"),
-  @("images\doctors\budi-rahmat.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/Dr.-dr.-Budi-Rahmat-SpBTKV-Subsp.JPKK_-1-rmy7cai3fv6g0kwz8wphkijn8s2sioy0k83avn6dhc.jpg"),
-  @("images\doctors\lira-firiana.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Lira-Firiana-Sp.-JP-Subsp.-P.-R.-Kv.-K-rmy7cai3fv6g0kwz8wphkijn8s2sioy0k83avn6dhc.jpg"),
-  @("images\doctors\anisa-rahmadhany.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr-anisa-rmy7cai3fv6g0kwz8wphkijn8s2sioy0k83avn6dhc.jpg"),
-  @("images\doctors\ankri-hakam.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Ankri-Hakam-Sp.-BTKV-FIATCVS-rmyh8k9vu8vyjtetvepv5408ve270obfvlro88xh34.jpg"),
-  @("images\doctors\pasati-lintangella.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Rr.-Pasati-Lintangella-Sp.BTKV_-rwiysxj377zy1wml94oszwgumlg61i5hlglmspmeo0.jpg"),
-  @("images\doctors\markz-sinurat.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Markz-Roland-Mulia-Pargomgom-Sinurat-SpJP-K-FIHA-rwiysupkmpw332qoplgxaf6gufu2eeual2n6cvql6o.jpg"),
-  @("images\doctors\kurniawan-prakoso.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Kurniawan-Prakoso-Sp-rmyh42ln6qqn2vxo3gu188syp4728qhlxdk5onl6tc.jpg"),
-  @("images\doctors\jetty-sedyawan.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/Dr.-dr.-Jetty-SedyawanSp.-JP-K-FIHA-FAsCC_-rmyh3hx70dybzgrpg7w8pe0tmn0zje7iij7h4kfum8.jpg"),
-  @("images\doctors\sarah-nursyirwan.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Sarah-Rafika-Nursyirwan-Sp-rmyh2z4f7p8lj9j0hzrpbirlqxln9g4vry5rj17q2o.jpg"),
-  @("images\doctors\m-harris.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Muhammad-Haris-Sp.JPK-FIHA_-rmyh4jiqlrdsvv93co5bh4j9e1vo3acrzpawbmw3pc.jpg"),
-  @("images\doctors\marulam-panggabean.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Marulam-M.-Panggabean-Sp.PD-Subsp.KV-Sp-rmyh562v5s8omicboxwd4yubnash80uc2syju9ynk0.jpg"),
-  @("images\doctors\ismail-dilawar.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/Dr.-dr.-Ismail-Dilawar-Sp.BTKV-Subsp.-JD-K-rmyh7lhutdkcm8tcihoo2us6w4tm3vhdetmph0d1hc.jpg"),
-  @("images\doctors\lies-dina-liastuti.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/Dr.-dr.-Lies-Dina-Liastuti-Sp.JP-Subsp.Eko_-rmyh71r8tutbufm0pr5i4hrif1iwm8b0c3xie76b40.jpg"),
-  @("images\doctors\laurent-yuwono.jpg", "https://braveheart.co.id/wp-content/uploads/elementor/thumbs/dr.-Laurent-Febrillia-Yuwono-Sp.JP-FIHA-rmyh1qy0ahk4dlb6nyo8kbwxttne7o9hxvhxz11874.jpg"),
-  @("images\packages\pkg-usg-vascular.jpg", "https://braveheart.co.id/wp-content/uploads/2026/02/USG-Screening-Vascular-768x432.jpeg"),
-  @("images\packages\pkg-braveheart-screening.jpg", "https://braveheart.co.id/wp-content/uploads/2026/02/BraveHeart-Screening-768x432.jpeg"),
-  @("images\packages\pkg-jantung-anak.jpg", "https://braveheart.co.id/wp-content/uploads/2026/02/Paket-Jantung-Anak-1920-x-1080-px-768x432.jpg"),
-  @("images\packages\pkg-pre-participation.jpg", "https://braveheart.co.id/wp-content/uploads/2026/02/Pre-Participation-Screening-768x432.jpeg"),
-  @("images\packages\pkg-healthy-heart.jpg", "https://braveheart.co.id/wp-content/uploads/2024/09/Medical-Check-Up-Healty-Heart-Package-Diamond-and-Platinum-768x432.jpeg"),
-  @("images\packages\pkg-heart-vascular.jpg", "https://braveheart.co.id/wp-content/uploads/2024/09/Medical-Check-Up-Heart-dan-Vascular-Gold-and-Silver-768x432.jpeg"),
-  @("images\packages\pkg-ablasi-af.jpg", "https://braveheart.co.id/wp-content/uploads/2026/02/Ablasi-Atrial-Fibrilasi-PFA-3D-Mapping-768x432.jpeg"),
-  @("images\articles\art-ring-atau-bypass.jpg", "https://braveheart.co.id/wp-content/uploads/2025/12/ChatGPT-Image-Dec-30-2025-10_08_52-AM-1024x683.jpg"),
-  @("images\articles\art-atrial-fibrilasi.jpg", "https://braveheart.co.id/wp-content/uploads/2026/01/ChatGPT-Image-Jan-2-2026-01_48_47-PM-1024x683.jpg"),
-  @("images\articles\art-olahraga.jpg", "https://braveheart.co.id/wp-content/uploads/2026/08/masalah-jantung-bisa-terjadi-saat-berolahraga-1024x576.jpg"),
-  @("images\articles\art-jantung-bocor.jpg", "https://braveheart.co.id/wp-content/uploads/2025/05/congenital-heart-disease-e1748587822591-1024x477.jpg"),
-  @("images\articles\art-mics.jpg", "https://braveheart.co.id/wp-content/uploads/2025/12/minimally-invasive-cardiac-surgery-768x511-1.webp"),
-  @("images\articles\art-8-tanda.jpg", "https://braveheart.co.id/wp-content/uploads/2025/07/nm-ten-signs-cardiologist_feature-1024x576.jpg")
+  @("images\articles\mengapa-masalah-jantung-bisa-terjadi-saat-berolahraga.jpg", "https://images.unsplash.com/photo-1607962837359-5e7e89f86776?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\atrial-fibrilasi-gangguan-irama-jantung-yang-sering-tidak-disadari.jpg", "https://images.unsplash.com/photo-1513224502586-d1e602410265?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\pasang-ring-jantung-atau-bypass.jpg", "https://images.unsplash.com/photo-1579684453423-f84349ef60b0?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\cek-calcium-score-deteksi-dini-untuk-tenang-dan-terlindungi.jpg", "https://images.unsplash.com/photo-1758206523830-a5b8afb372a6?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\pemeriksaan-genomik-rahasia-pencegahan-penyakit-jantung.jpg", "https://images.unsplash.com/photo-1606206591513-adbfbdd7a177?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\enzim-jantung-marker-penting-penanda-kerusakan-sel-jantung.jpg", "https://images.unsplash.com/photo-1615461066159-fea0960485d5?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\benarkah-sakit-jantung-bisa-menyebabkan-stroke.jpg", "https://images.unsplash.com/photo-1758691462668-046fd85ceac9?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\gagal-jantung-mengapa-terjadi-dan-bagaimana-penanganannya.jpg", "https://images.unsplash.com/photo-1765222385397-6c2ea556086f?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\pemulihan-pasca-pci-kapan-pasien-boleh-beraktivitas-lagi.jpg", "https://images.unsplash.com/photo-1765222385062-11262da1ff2e?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\ablasi-pada-atrial-fibrilasi-af-what-who-and-when.jpg", "https://images.unsplash.com/photo-1682706841281-f723c5bfcd83?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\persiapan-pasang-ring-jantung.jpg", "https://images.unsplash.com/photo-1758691462863-9e1b8a863140?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\penyakit-jantung-koroner.jpg", "https://images.unsplash.com/photo-1618939304347-e91b1f33d2ab?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\apakah-diabetes-diam-diam-menyebabkan-penyakit-jantung-koroner.jpg", "https://images.unsplash.com/photo-1683727186226-910f31a9da45?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\menambal-pembuluh-besayang-robek-dengan-evar-atau-tevar.jpg", "https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\prosedur-pemasangan-ring-jantung-lebih-cepat-dengan-pemulihan-hanya-1-hari-fast-track-pci.jpg", "https://images.unsplash.com/photo-1504813184591-01572f98c85f?w=1400&q=75&auto=format&fit=crop"),
+  @("images\articles\minimally-invasive-cardiac-surgery-dapat-dilakukan-di-braveheart-cardiovascular-center.jpg", "https://images.unsplash.com/photo-1758038807167-917c95cc0864?w=1400&q=75&auto=format&fit=crop"),
+  @("images\packages\pkg-calcium-score.webp", "https://brawijayahospital.com/api/proxy?service=internal&path=assets/1739f29f-944c-4c57-a553-342ad2893593&format=webp&width=1200")
 )
 foreach ($i in $list) {
   if ((Test-Path $i[0]) -and ((Get-Item $i[0]).Length -gt 0)) { Write-Host "skip $($i[0])"; continue }

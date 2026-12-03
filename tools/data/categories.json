@@ -1,0 +1,38 @@
+{
+ "126": {
+  "name": "Bedah Thoraks & Vascular",
+  "slug": "bedah-thoraks-vascular"
+ },
+ "118": {
+  "name": "Cardiology",
+  "slug": "cardiology"
+ },
+ "120": {
+  "name": "Cardiology Intervention",
+  "slug": "cardiology-intervention"
+ },
+ "116": {
+  "name": "Kardiologi",
+  "slug": "kardiologi"
+ },
+ "73": {
+  "name": "Kardiologi Intervensi",
+  "slug": "kardiologi-intervensi"
+ },
+ "122": {
+  "name": "Layanan",
+  "slug": "layanan"
+ },
+ "8": {
+  "name": "Tanpa Kategori",
+  "slug": "uncategorized-id"
+ },
+ "124": {
+  "name": "Tindakan",
+  "slug": "tindakan"
+ },
+ "1": {
+  "name": "Uncategorized",
+  "slug": "uncategorized"
+ }
+}

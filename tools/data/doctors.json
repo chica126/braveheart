@@ -1,0 +1,949 @@
+{
+ "arindya-rezeki-id": {
+  "title": "dr. Arindya Rezeki, Sp.JP",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Jantung",
+   "Pemeriksaan Kesehatan",
+   "Ultrasonografi Doppler"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Selasa",
+    "08.00 - 11.00"
+   ],
+   [
+    "Kamis",
+    "08.00 - 11.00"
+   ],
+   [
+    "Sabtu",
+    "10.00 - 14.00"
+   ]
+  ],
+  "profil": [
+   "dr. Arindya Rezeki, Sp.JP adalah seorang Dokter Spesialis Kardiologi Umum yang berfokus pada pencegahan, diagnosis, dan penanganan berbagai penyakit yang berkaitan dengan jantung dan sistem peredaran darah. Beliau menamatkan pendidikan Kedokteran Umum di Universitas Indonesia pada tahun 2011 dan dilanjutkan dengan Spesialis Jantung dan Pembuluh Darah di universitas yang sama dan beliau selesaikan pada tahun 2022."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "2013",
+   "Cardiologist (Sp",
+   "JP), Cardiology Residency, FK UI Jakarta",
+   "2011",
+   "General Practitioner (dr.), FK UI Jakarta",
+   "2008",
+   "Bachelor of Medicine (S.Ked), FK UI Jakarta"
+  ],
+  "riset": [
+   "Clinical profiles and outcomes of patients with ST-Elevation Acute Coronary Syndrome (STE-ACS) in Non-Primary PCI Capable Hospital Jogjakarta. Cardiology Update 2018",
+   "PDA closure in pregnant woman, minimal fluoroscopy. ISICAM 2021",
+   "Endovascular Procedure in Patient with Ruptured Abdominal Aortic Aneurysm after High-Risk Early Percutaneous Coronary Intervention. International College of Angiology 2021"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2024/09/dr.-Arindya-Rezeki-Sp.JP_-scaled.jpg",
+  "foto_local": null
+ },
+ "budi-rahmat": {
+  "title": "Dr. dr. Budi Rahmat, SpBTKV, Subsp.JPK(K)",
+  "keahlian": [
+   "Pediatrik and Congenital Heart Surgery (Kelainan Jantung Bawaan pada anak maupun dewasa)",
+   "Operasi Perbaikan Katub Jantung",
+   "Kelainan jantung bawaan kompleks"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Senin",
+    "14.00 - 16.00"
+   ],
+   [
+    "Jumat",
+    "14.00 - 16.00"
+   ],
+   [
+    "Sabtu",
+    "08.00 - 10.00"
+   ]
+  ],
+  "profil": [
+   "Dr. dr. Budi Rahmat, Sp.BTKV, Subsp.JPK(K) adalah seorang Dokter Spesialis Bedah Kardiotoraks dan Vaskular Konsultan Bedah Jantung Pediatrik & Kongenital, dengan subspesialisasi di bidang Jantung, Paru, dan Pembuluh Darah (JPK) anak, serta menyandang gelar Doktor. Beliau berfokus pada diagnosis dan penanganan masalah kesehatan yang memerlukan tindakan bedah pada dada (toraks), jantung (kardiak), dan pembuluh darah (vaskular). Dengan keahlian yang sangat spesifik dan didukung oleh pendidikan Doktoral, beliau berkompeten dalam menangani kasus bedah yang kompleks, termasuk bedah jantung, paru-paru, dan rekonstruksi pembuluh darah pada anak. Profesi dan gelarnya menunjukkan dedikasi beliau dalam memberikan pelayanan bedah berteknologi tinggi dan berbasis riset mutakhir untuk mengoptimalkan hasil bagi pasien."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "2001",
+   "Medical Doctor – MD (University of North Sumatra, Indonesia)",
+   "2008",
+   "Cardiothoracic & Vascular Surgeon (University of Indonesia)",
+   "2012",
+   "Pediatric & Congenital Heart Surgery Consultant (King Faisal Specialist Hospital & Research Center, Riyadh, Saudi Arabia)",
+   "2013",
+   "Pediatric & Congenital Heart Surgery Consultant (Hospital for Sick Children – SickKids, University of Toronto, Canada)",
+   "2023",
+   "Doctor of Philosophy – PhD, Faculty of Medicine, University of Indonesia"
+  ],
+  "riset": [],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2025/01/Dr.-dr.-Budi-Rahmat-SpBTKV-Subsp.JPKK_-1.jpg",
+  "foto_local": "2025__01__Dr.-dr.-Budi-Rahmat-SpBTKV-Subsp.JPKK_-1.jpg"
+ },
+ "dr-anas-alatas-span-kakv-2": {
+  "title": "dr. Anas Alatas, SpAn-KAKV",
+  "keahlian": [],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [],
+  "profil": [
+   "dr. Anas Alatas, Sp.An, KAKV adalah Dokter Spesialis Anestesiologi Konsultan Kardiovaskular. dr. Anas Alatas, Sp.An, KAKV mengambil pendidikan dokter umum di Universitas Padjajaran dan melanjutkan sekolah spesialis anestesi dan terapi intensif serta subspesialisasi di Universitas Indonesia."
+  ],
+  "profil_list": [],
+  "pendidikan": [],
+  "riset": [],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2024/09/dr.-Anas-Alatas-SpAn-KAKV-1.jpg",
+  "foto_local": null
+ },
+ "dr-anisa-rahmadhany": {
+  "title": "dr. Anisa Rahmadhany, Sp.A, Subsp. Kardio",
+  "keahlian": [
+   "Pemeriksaan dan konsultasi kelainan jantung pada anak",
+   "Skrining kelainan jantung bawaan ( echocardiografi pada bayi dan anak-anak)",
+   "Tindakan intervensi pada kelainan jantung bawaan"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Selasa",
+    "14.00 - 16.00"
+   ],
+   [
+    "Jumat",
+    "17.00 - 19.00"
+   ],
+   [
+    "Sabtu",
+    "08.00 - 10.00"
+   ]
+  ],
+  "profil": [
+   "dr. Anisa Rahmadhany, Sp.A, Subsp.Kardio adalah seorang Konsultan Jantung Anak. Beliau berfokus pada diagnosis, pencegahan, dan penanganan berbagai penyakit yang berkaitan dengan jantung dan pembuluh darah pada bayi, anak-anak, dan remaja. Keahlian beliau mencakup penanganan kondisi seperti kelainan jantung bawaan, penyakit jantung rematik, aritmia, hingga masalah tekanan darah pada anak. Dengan pengetahuan mendalam di bidang kardiologi pediatri, dr. Anisa berkomitmen untuk memberikan perawatan yang akurat and komprehensif, memastikan kesehatan jantung optimal untuk mendukung tumbuh kembang anak."
+  ],
+  "profil_list": [],
+  "pendidikan": [],
+  "riset": [],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2025/02/dr-anisa.jpg",
+  "foto_local": "2025__02__dr-anisa.jpg"
+ },
+ "dr-ankri-hakam-sp-btkv-fiatcvs": {
+  "title": "dr. Ankri Hakam, Sp. BTKV, FIATCVS",
+  "keahlian": [
+   "Operasi bypass jantung (CABG – Coronary Artery Bypass Grafting)",
+   "Bedah katup jantung (penggantian atau perbaikan katup mitral, aorta,",
+   "Operasi kelainan jantung bawaan (ASD, VSD, TOF)",
+   "Operasi varises dan insufisiensi vena kronis",
+   "Bypass pembuluh darah perifer (untuk penyakit arteri perifer)",
+   "Aneurisma abdominal aorta (AAA) – open repair maupun EVAR",
+   "Bedah Toraks (Dada)",
+   "Video-Assisted Thoracoscopic Surgery (VATS)",
+   "Endovascular procedures (EVAR, TEVAR)",
+   "Thoracoscopic sympathectomy untuk hiperhidrosis",
+   "Manajemen Luka dan Gangguan Sirkulasi",
+   "Pemasangan dan Evaluasi Alat Bantu Jantung",
+   "Trauma thorax terbuka (hemotoraks, tension pneumothorax, cardiac tamponade)"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Senin",
+    "13.00 - 15.00"
+   ],
+   [
+    "Selasa",
+    "13.00 - 15.00"
+   ],
+   [
+    "Kamis",
+    "13.00 - 15.00"
+   ],
+   [
+    "Jumat",
+    "16.00 - 18.00"
+   ]
+  ],
+  "profil": [
+   "dr. Ankri Hakam, Sp.BTKV, FIATCVS adalah seorang Dokter Spesialis Bedah Kardiotoraks dan Vaskular. Beliau memiliki keahlian dalam menangani berbagai tindakan bedah jantung, pembuluh darah, dan rongga dada.",
+   "Layanan medis yang diberikan mencakup operasi bypass jantung (CABG), bedah katup, penanganan kelainan jantung bawaan, hingga prosedur minimal invasif seperti Video-Assisted Thoracoscopic Surgery (VATS) and tindakan endovaskular. Selain itu, dr. Ankri Hakam juga berpengalaman dalam menangani kasus trauma toraks serta manajemen gangguan sirkulasi dan luka."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "2025",
+   "Management of Asymptomatic Hybrid Intralobar Pulmonary Sequestration and Congenital Pulmonary Airway Malformation in Pediatric Patients: A Case Report",
+   "2025",
+   "Mature Teratoma of Anterior Mediastinum: Early Diagnosis and Management in Tertiary Hospital",
+   "2022",
+   "Achalasia with Concurrent Severe Sliding Hiatal Hernia: Case Report",
+   "2015",
+   "Association between Right Ventricular Hypertrophy and Severity of Chronic Obstructive Pulmonary Disease"
+  ],
+  "riset": [],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/02/dr.-Ankri-Hakam-Sp.-BTKV-FIATCVS.jpg",
+  "foto_local": "2026__02__dr.-Ankri-Hakam-Sp.-BTKV-FIATCVS.jpg"
+ },
+ "dr-baginda-asyraf-hasibuan-m-kedcardio-sp-jp": {
+  "title": "dr. Baginda Asyraf Hasibuan, M.Ked(Cardio), Sp.JP",
+  "keahlian": [
+   "Hipertensi",
+   "Angina (nyeri dada)",
+   "Penyakit Jantung Koroner (PJK)",
+   "Gagal Jantung",
+   "Penyakit Jantung Katup",
+   "Pemeriksaan Echocardiography",
+   "Pemeriksaan Treadmill",
+   "USG doppler Vaskular",
+   "Holter",
+   "Prevensi penyakit jantung"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Depok"
+  ],
+  "jadwal": [
+   [
+    "Senin",
+    "14.00 - 17.00"
+   ],
+   [
+    "Kamis",
+    "09.00 - 12.00"
+   ],
+   [
+    "Sabtu",
+    "08.00 - 10.00"
+   ]
+  ],
+  "profil": [
+   "dr. Baginda Asyraf Hasibuan, M.Ked(Cardio), Sp.JP adalah dokter spesialis jantung dan pembuluh darah yang menyediakan layanan komprehensif mulai dari pencegahan hingga pengobatan penyakit kardiovaskular. Keahlian klinis beliau mencakup penanganan hipertensi, evaluasi nyeri dada (angina), manajemen penyakit jantung koroner, gagal jantung, serta pengobatan penyakit jantung katup.",
+   "Untuk menunjang diagnosis yang akurat, dr. Baginda menyediakan berbagai fasilitas pemeriksaan penunjang seperti Echocardiography, Treadmill Test (Exercise Stress Test), USG Doppler Vaskular, hingga pemantauan Holter. Beliau berkomitmen untuk memberikan skrining penyakit jantung sejak dini guna mencegah komplikasi lebih lanjut dan meningkatkan kualitas hidup setiap pasien yang ditanganinya."
+  ],
+  "profil_list": [],
+  "pendidikan": [],
+  "riset": [],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/04/dr.-Baginda-Asyraf-Hasibuan-M.KedCardio-Sp.JP_.jpg",
+  "foto_local": "2026__04__dr.-Baginda-Asyraf-Hasibuan-M.KedCardio-Sp.JP_.jpg"
+ },
+ "dr-dr-eka-ginanjar-mars-sp-pd-subsp-kv": {
+  "title": "Dr. dr. Eka Ginanjar, MARS, Sp.PD, Subsp.KV",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Kardiologi",
+   "Fellowship kardiologi intervensi"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Taman Mini"
+  ],
+  "jadwal": [
+   [
+    "Senin",
+    "16:00 - 20:00"
+   ],
+   [
+    "Rabu",
+    "16:00 - 20:00"
+   ],
+   [
+    "Jumat",
+    "17:00 - 19:00"
+   ],
+   [
+    "Sabtu",
+    "09:00 - 11:00"
+   ]
+  ],
+  "profil": [
+   "Dr. dr. Eka Ginanjar, MARS, Sp.PD, Subsp.KV adalah seorang Konsultan Kardiologi Intervensi yang memiliki keahlian mendalam dalam pemeriksaan serta konsultasi kardiologi, termasuk program fellowship kardiologi intervensi. Beliau memiliki latar belakang pendidikan yang sangat komprehensif dari Universitas Indonesia, mencakup kelulusan medis di berbagai jenjang tahun (2003, 2009, 2014), gelar Magister Administrasi Rumah Sakit (MARS) pada 2020, serta penyelesaian Program Doktoral pada tahun 2019.",
+   "Kompetensi internasional beliau diperkuat melalui Fellowship Interventional and Clinical Cardiology di IJN Malaysia pada tahun 2012. Selain itu, dedikasi beliau dalam bidang intervensi jantung dibuktikan dengan perolehan Brevet Intervensi Kardiologi Level 3 pada tahun 2018. Kombinasi antara keilmuan akademis yang tinggi dan pengalaman klinis intervensi yang luas menjadikan beliau pakar yang unggul dalam menangani berbagai tindakan jantung invasif minimal."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "2003",
+   "FKUI",
+   "2009",
+   "FKUI",
+   "2014",
+   "FKUI",
+   "2020",
+   "MARS FKUI",
+   "2019",
+   "Doctoral Program"
+  ],
+  "riset": [
+   "2012 – Fellowship Interventional and Clinical Cardiology, IJN Malaysia",
+   "2018 – Brevet Interventional Cardiology Level 3"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/04/Dr.-dr.-Eka-Ginanjar-MARS-Sp.PD-Subsp.jpg",
+  "foto_local": "2026__04__Dr.-dr.-Eka-Ginanjar-MARS-Sp.PD-Subsp.jpg"
+ },
+ "dr-dr-ismail-dilawar-sp-btkv-subsp-jd-k": {
+  "title": "Dr. dr. Ismail Dilawar, Sp.BTKV, Subsp. JD (K)",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Kardiologi",
+   "Penggantian Katup Aorta",
+   "Prosedur Perikardium Autologus"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Taman Mini"
+  ],
+  "jadwal": [
+   [
+    "Selasa",
+    "17:00 - 20:00"
+   ],
+   [
+    "Rabu",
+    "17:00 - 20:00"
+   ],
+   [
+    "Jumat",
+    "17:00 - 20:00"
+   ]
+  ],
+  "profil": [
+   "Dr. dr. Ismail Dilawar, Sp.BTKV, Subsp. JD (K) adalah Konsultan Bedah Toraks dan Kardiovaskular yang memiliki kepakaran tinggi dalam operasi katup jantung dan prosedur aorta. Beliau merupakan lulusan Kedokteran Umum Universitas Indonesia yang kemudian meraih gelar Doktor Ilmu Kedokteran di institusi yang sama pada tahun 2022, serta telah menyelesaikan pelatihan bedah jantung tingkat lanjut (Cardiac Thoracic Training) di IJN Malaysia.",
+   "Dalam karier profesionalnya, dr. Ismail aktif dalam riset dan publikasi ilmiah mengenai teknik bedah inovatif, seperti penelitian penggantian katup aorta menggunakan prosedur perikardium autologus pada tahun 2023. Keahliannya mencakup prosedur bedah kompleks dan penanganan kasus darurat seperti perdarahan mediastinum akut, menjadikannya salah satu ahli bedah jantung yang sangat kompeten di bidangnya."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "2022",
+   "Doktor Ilmu Kedokteran, Universitas Indonesia",
+   "2011",
+   "MARS, Universitas Indonesia",
+   "2007",
+   "Cardiac Thoracic Training, IJN Malaysia",
+   "1994",
+   "Kedokteran Umum, UI"
+  ],
+  "riset": [
+   "2023 – Research: Aortic valve replacement with single strip autologous pericardium",
+   "2022 – Case Report: Acute Mediastinal Bleeding with Pleural Escape"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/04/Dr.-dr.-Ismail-Dilawar-Sp.BTKV-Subsp.-JD-K.jpg",
+  "foto_local": "2026__04__Dr.-dr.-Ismail-Dilawar-Sp.BTKV-Subsp.-JD-K.jpg"
+ },
+ "dr-dr-lies-dina-liastuti-sp-jp-subsp-eko-k": {
+  "title": "Dr. dr. Lies Dina Liastuti, Sp.JP, Subsp.Eko. (K)",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Kardiologi"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Taman Mini"
+  ],
+  "jadwal": [
+   [
+    "Selasa",
+    "17:00 - 19:00"
+   ],
+   [
+    "Kamis",
+    "17:00 - 19:00"
+   ]
+  ],
+  "profil": [
+   "Dr. dr. Lies Dina Liastuti, Sp.JP, Subsp.Eko. (K) merupakan seorang Konsultan Ekokardiografi yang memiliki kepakaran mendalam dalam layanan pemeriksaan dan konsultasi kardiologi. Sebagai seorang konsultan, beliau fokus pada penggunaan teknologi pencitraan jantung untuk mendeteksi berbagai kelainan struktur dan fungsi jantung secara akurat, guna memberikan landasan diagnosis yang kuat bagi para pasiennya.",
+   "Beliau merupakan dokter spesialis jantung dan pembuluh darah yang telah mencapai jenjang subspesialisasi di bidang ekokardiografi. Dengan gelar doktor yang dimilikinya, beliau menggabungkan pemahaman akademis yang mendalam dengan keahlian klinis yang mumpuni, menjadikannya salah satu ahli terpercaya dalam penanganan kesehatan kardiovaskular melalui metode diagnostik non-invasif yang mutakhir."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "Subspesialis Ekokardiografi",
+   "Spesialis Jantung & Pembuluh Darah"
+  ],
+  "riset": [],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/04/Dr.-dr.-Lies-Dina-Liastuti-Sp.JP-Subsp.Eko_.jpg",
+  "foto_local": "2026__04__Dr.-dr.-Lies-Dina-Liastuti-Sp.JP-Subsp.Eko_.jpg"
+ },
+ "dr-jetty-sedyawan-sp-jp": {
+  "title": "dr. Jetty Sedyawan, Sp.JP",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Kardiologi",
+   "Fellowship Kardiologi Intervensi"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Antasari"
+  ],
+  "jadwal": [
+   [
+    "Jumat",
+    "10:00 - 12:00"
+   ]
+  ],
+  "profil": [
+   "dr. Jetty Sedyawan, Sp.JP adalah Konsultan Kardiologi Intervensi senior yang memiliki pengalaman luas dalam pemeriksaan kardiologi dan berbagai prosedur intervensi jantung. Beliau merupakan lulusan Fakultas Kedokteran Universitas Indonesia (FKUI) untuk pendidikan umum pada tahun 1978 dan spesialis jantung pada tahun 1989, serta memegang gelar prestisius FIHA dan FASCC sebagai pengakuan atas profesionalismenya.",
+   "Selain praktik klinis, dr. Jetty juga memberikan kontribusi signifikan dalam dunia riset kardiovaskular. Beberapa penelitian yang telah dipublikasikannya mencakup studi tentang efek asam asetilsalisilat dosis rendah terhadap agregasi trombosit pada tahun 1992, serta penelitian mengenai korelasi antara protein urin dengan disfungsi vaskular pada tahun 2016, yang memperkuat dasar ilmiah dalam pelayanan pasiennya."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "1978",
+   "FKUI Kedokteran",
+   "1989",
+   "FKUI Spesialis Jantung dan Pembuluh Darah"
+  ],
+  "riset": [
+   "1992 – Research: Effect of low dose acetylsalicylic acid on platelet aggregation",
+   "2016 – Research: Correlation Between Urinary Protein and Vascular Dysfunction"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/04/Dr.-dr.-Jetty-SedyawanSp.-JP-K-FIHA-FAsCC_.jpg",
+  "foto_local": "2026__04__Dr.-dr.-Jetty-SedyawanSp.-JP-K-FIHA-FAsCC_.jpg"
+ },
+ "dr-kurniawan-prakoso-spjp": {
+  "title": "dr. Kurniawan Prakoso, SpJP",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Kardiologi",
+   "Penanganan Aritmia",
+   "Rehabilitasi Jantung"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Antasari",
+   ",",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Senin",
+    "08.00 - 14.00 (Saharjo)"
+   ],
+   [
+    "Selasa",
+    "08.00 - 14.00 (Saharjo)"
+   ],
+   [
+    "Rabu",
+    "08.00 - 14.00 (Saharjo) & 09:00 - 12:00 (Antasari)"
+   ],
+   [
+    "Kamis",
+    "13.00 - 16.00 (Saharjo)"
+   ],
+   [
+    "Jumat",
+    "08.00 - 11.30 (Saharjo)"
+   ],
+   [
+    "Sabtu",
+    "08:00 - 10:00 (Antasari) &11.00 - 18.00  (Saharjo) & 18:00 - 21.00 (Saharjo)* by appointment"
+   ],
+   [
+    "Minggu",
+    "10:00 - 12:00 (Antasari)"
+   ]
+  ],
+  "profil": [
+   "dr. Kurniawan Prakoso, SpJP adalah dokter spesialis jantung dan pembuluh darah yang melayani konsultasi kardiologi, manajemen aritmia, dan program rehabilitasi jantung. Beliau menyelesaikan pendidikan kedokteran dan residensi kardiologinya di Universitas Padjadjaran, di mana beliau memperoleh pemahaman mendalam mengenai kesehatan sistem kardiovaskular secara menyeluruh dari pencegahan hingga pemulihan.",
+   "Beliau dikenal sebagai klinisi yang sangat adaptif terhadap kemajuan teknologi medis terbaru, terbukti dengan partisipasinya dalam berbagai workshop tingkat lanjut pada tahun 2025. Workshop tersebut mencakup manajemen aritmia dalam perawatan harian, integrasi rehabilitasi jantung, serta pemanfaatan teknologi CT Scan dan MRI khusus untuk diagnosis penyakit jantung iskemik guna memberikan hasil pemeriksaan yang lebih presisi."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "2015",
+   "Bachelor Degree, Universitas Padjadjaran"
+  ],
+  "riset": [
+   "2025 – Workshop: Integrating Cardiac Rehabilitation"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/04/dr.-Kurniawan-Prakoso-Sp.jpg",
+  "foto_local": "2026__04__dr.-Kurniawan-Prakoso-Sp.jpg"
+ },
+ "dr-laurent-febrilia-yuwono-sp-jp-fiha": {
+  "title": "dr. Laurent Febrilia Yuwono, Sp.JP, FIHA",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Kardiologi",
+   "PCI Tingkat Dasar",
+   "Pemantauan Holter"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Tangerang"
+  ],
+  "jadwal": [
+   [
+    "Senin",
+    "10:00 - 13:30 & 16:30 - 21:00"
+   ],
+   [
+    "Selasa",
+    "12:00 - 13:30 & 16:30 - 21:00"
+   ],
+   [
+    "Rabu",
+    "12:00 - 13:30 & 16:30 - 21:00"
+   ],
+   [
+    "Kamis",
+    "12:00 - 13:30 & 16:30 - 21:00"
+   ],
+   [
+    "Jumat",
+    "10:00 - 13:30 & 16:30 - 20:00"
+   ],
+   [
+    "Sabtu",
+    "10:00 - 13:30 & 16:30 - 20:00"
+   ]
+  ],
+  "profil": [
+   "dr. Laurent Febrilia Yuwono, Sp.JP, FIHA merupakan seorang Konsultan Kardiologi Intervensi yang mendedikasikan praktiknya untuk layanan pemeriksaan jantung menyeluruh, prosedur PCI tingkat dasar, hingga pemantauan Holter. Beliau merupakan lulusan spesialis dari Universitas Sebelas Maret yang terus memperdalam kompetensinya melalui pelatihan khusus dalam bidang intervensi koroner perkutan dasar serta program proteksi dan keselamatan radiasi pada tahun 2023.",
+   "Selain fokus pada tindakan klinis, dr. Laurent sangat aktif mengikuti berbagai pengembangan medis internasional untuk menunjang kualitas pelayanan pasien. Hal ini dibuktikan dengan partisipasi aktifnya dalam Workshop PDA (Basic to Advanced) di ISICAM 2022, workshop penyakit vaskular dan pemantauan Holter di WECOC 2020, serta keterlibatannya sebagai peserta aktif dalam perhimpunan ASMIHA selama periode 2016 hingga 2022."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "2009",
+   "S1 Spesialis: Universitas Sebelas Maret",
+   "2012",
+   "S1: Universitas Sebelas Maret",
+   "2023",
+   "Pelatihan Kardilogi Intervensi Coroner Perkutan Dasar",
+   "2023",
+   "Pelatihan Proteksi dan Keselamatan Radiasi"
+  ],
+  "riset": [
+   "2022 – Workshop PDA from basic to advanced 14th ISICAM",
+   "2020 – Workshop vascular disease 32nd WECOC",
+   "2020 – Workshop A to Z holter monitoring 32nd WECOC",
+   "2016-2022 – Peserta aktif ASMIHA"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/04/dr.-Laurent-Febrillia-Yuwono-Sp.JP-FIHA.jpg",
+  "foto_local": "2026__04__dr.-Laurent-Febrillia-Yuwono-Sp.JP-FIHA.jpg"
+ },
+ "dr-m-harris-spjp-k": {
+  "title": "dr M. Harris, SpJP (K)",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Kardiologi",
+   "PCI / Pasang Ring Jantung",
+   "Angioplasti Balon"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Taman Mini"
+  ],
+  "jadwal": [
+   [
+    "Senin",
+    "17:00 - 21:00"
+   ],
+   [
+    "Rabu",
+    "17:00 - 21:00"
+   ],
+   [
+    "Jumat",
+    "17:00 - 21:00"
+   ]
+  ],
+  "profil": [
+   "dr. M. Harris, SpJP (K) merupakan seorang Konsultan Kardiologi Intervensi yang ahli dalam melakukan tindakan invasif minimal seperti PCI (pemasangan ring jantung) dan angioplasti balon. Menempuh seluruh jenjang pendidikan spesialis hingga subspesialis di Universitas Gadjah Mada (UGM), beliau memiliki landasan akademis dan klinis yang sangat kuat dalam menangani kasus-kasus penyumbatan pembuluh darah koroner yang kompleks.",
+   "Fokus utama praktik dr. Harris meliputi prosedur Primary PCI untuk serangan jantung akut, serta penggunaan teknologi canggih seperti FFR/iFR dan IVUS sebagai panduan dalam tindakan PCI. Selain itu, beliau memiliki keahlian khusus dalam melakukan prosedur Rotablator untuk menangani lesi atau penyumbatan yang memiliki kalsifikasi (pengapuran) berat, guna memastikan hasil pemasangan ring yang optimal bagi pasien."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "2004",
+   "FK UGM",
+   "2013",
+   "FK UGM Spesialis Jantung",
+   "2021",
+   "FK UGM Subspesialis Intervensi"
+  ],
+  "riset": [
+   "Fokus pada Primary PCI, FFR/iFR, IVUS guidance PCI, dan Rotablator pada lesi kalsifikasi berat"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/04/dr.-Muhammad-Haris-Sp.JPK-FIHA_.jpg",
+  "foto_local": "2026__04__dr.-Muhammad-Haris-Sp.JPK-FIHA_.jpg"
+ },
+ "dr-marulam-m-panggabean-sp-pd-subsp-kv-sp-jp": {
+  "title": "dr. Marulam M. Panggabean, Sp.PD, Subsp.KV, Sp.JP",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Kardiologi"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Taman Mini"
+  ],
+  "jadwal": [
+   [
+    "Selasa",
+    "08:00 - 09:30"
+   ],
+   [
+    "Kamis",
+    "08:00 - 09:30"
+   ]
+  ],
+  "profil": [
+   "dr. Marulam M. Panggabean, Sp.PD, Subsp.KV, Sp.JP adalah seorang Konsultan Kedokteran Kardiovaskular senior yang memiliki spesialisasi dalam layanan pemeriksaan dan konsultasi kardiologi menyeluruh. Dengan pengalaman klinis yang sangat luas, beliau fokus pada diagnosis dan tata laksana penyakit jantung serta pembuluh darah untuk memastikan pasien mendapatkan penanganan yang tepat dan berkualitas.",
+   "Beliau merupakan akademisi dan praktisi lulusan Fakultas Kedokteran Universitas Indonesia (FKUI), di mana beliau menyelesaikan pendidikan Spesialis Penyakit Dalam pada tahun 1984 dan dilanjutkan dengan pendidikan Spesialis Jantung pada tahun 1994. Kombinasi keahlian dalam bidang penyakit dalam dan kardiologi menjadikan beliau seorang ahli yang sangat kompeten dalam menangani kasus kardiovaskular yang kompleks."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "1984",
+   "FKUI Spesialis Penyakit Dalam",
+   "1994",
+   "FKUI Spesialis Jantung"
+  ],
+  "riset": [],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/04/dr.-Marulam-M.-Panggabean-Sp.PD-Subsp.KV-Sp.jpg",
+  "foto_local": "2026__04__dr.-Marulam-M.-Panggabean-Sp.PD-Subsp.KV-Sp.jpg"
+ },
+ "dr-sarah-rafika-nursyirwan-sp-a-k": {
+  "title": "dr. Sarah Rafika Nursyirwan, Sp.A (K)",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Jantung Anak",
+   "Penanganan Penyakit Jantung Bawaan"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Antasari"
+  ],
+  "jadwal": [
+   [
+    "Selasa",
+    "16:00 - 18:00"
+   ]
+  ],
+  "profil": [
+   "dr. Sarah Rafika Nursyirwan, Sp.A (K) adalah seorang Konsultan Jantung Anak yang memiliki keahlian khusus dalam pemeriksaan serta konsultasi kesehatan jantung pada bayi dan anak-anak. Fokus utama praktik medis beliau mencakup manajemen Penyakit Jantung Bawaan (PJB) serta penanganan gangguan irama jantung atau aritmia pada pasien pediatrik untuk memastikan tumbuh kembang jantung anak yang optimal.",
+   "Seluruh jenjang pendidikan medis dr. Sarah diselesaikan di Universitas Indonesia, mulai dari gelar Dokter Umum, Spesialis Anak, hingga mencapai gelar Subspesialis Kardiologi Anak. Dengan latar belakang pendidikan yang kuat dari institusi ternama, beliau berkomitmen memberikan diagnosis yang akurat dan pengobatan yang komprehensif bagi anak-anak dengan gangguan kardiovaskular."
+  ],
+  "profil_list": [],
+  "pendidikan": [],
+  "riset": [
+   "Penyakit Jantung Bawaan, Aritmia – Fokus pada diagnosis dan pengobatan masalah kesehatan jantung pada bayi dan anak"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/04/dr.-Sarah-Rafika-Nursyirwan-Sp.jpg",
+  "foto_local": "2026__04__dr.-Sarah-Rafika-Nursyirwan-Sp.jpg"
+ },
+ "lira-firiana": {
+  "title": "dr Lira Firiana, Sp. JP, Subsp. P. R. Kv. (K)",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Kardiologi",
+   "Ekokardiografi",
+   "Cardiac Stress Test",
+   "Cardiovascular Prevention",
+   "Vascular Ultrasound"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Selasa",
+    "16.00 - 18.00"
+   ],
+   [
+    "Kamis",
+    "16.00 - 18.00"
+   ]
+  ],
+  "profil": [
+   "dr. Lira Firiana, Sp.JP, Subsp.P.R.Kv(K) adalah Konsultan Prevensi dan Rehabilitasi Kardiovaskular dengan subspesialisasi di bidang Pencitraan, Rehabilitasi, dan Kedokteran Vaskular (P.R.Kv). Beliau memiliki keahlian komprehensif dalam pencegahan, diagnosis, dan pemulihan penyakit jantung serta pembuluh darah.",
+   "Fokus utama dr. Lira adalah pendekatan preventif dan rehabilitatif—membantu pasien menjaga kesehatan jantung melalui deteksi dini, edukasi gaya hidup, serta program rehabilitasi yang terstruktur untuk mendukung pemulihan pasca-intervensi dan meningkatkan kualitas hidup pasien.",
+   "Dengan pemanfaatan teknologi pencitraan jantung mutakhir, dr. Lira memastikan setiap diagnosis dan rencana perawatan dilakukan secara akurat dan personal. Beliau berkomitmen memberikan layanan kardiovaskular yang menyeluruh, berpusat pada pasien, dan berorientasi pada keberlanjutan kesehatan jantung."
+  ],
+  "profil_list": [],
+  "pendidikan": [],
+  "riset": [],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2025/01/dr.-Lira-Firiana-Sp.-JP-Subsp.-P.-R.-Kv.-K.jpg",
+  "foto_local": "2025__01__dr.-Lira-Firiana-Sp.-JP-Subsp.-P.-R.-Kv.-K.jpg"
+ },
+ "markz-roland-mulia-pargomgom-sinurat-id": {
+  "title": "dr. Markz Roland Mulia Pargomgom Sinurat, SpJP (K), FIHA",
+  "keahlian": [],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Selasa",
+    "10.00 - 13.00"
+   ],
+   [
+    "Rabu",
+    "10.00 - 13.00"
+   ],
+   [
+    "Sabtu",
+    "10.00 - 13.00"
+   ]
+  ],
+  "profil": [
+   "dr. Markz Roland Mulia Pargomgom Sinurat, SpJP (K), FIHA merupakan dokter Spesialis Jantung dan Pembuluh Darah Konsultan yang ahli dalam berbagai prosedur intervensi kardiovaskular dan vaskular. Keahlian klinis beliau meliputi Percutaneous Coronary Intervention (PCI), angioplasti transluminal perkutan, trombektomi, ablasi laser endovena, serta prosedur reparasi aneurisma endovaskuler termasuk reparasi endovaskuler aneurisma aorta toraks.",
+   "Melalui penguasaan berbagai teknik intervensi berbasis kateter dan minimal invasif, dr. Markz berfokus memberikan penanganan gangguan jantung dan pembuluh darah secara akurat. Pendekatan klinis ini ditujukan untuk mengatasi penyumbatan maupun kelainan pembuluh darah secara efektif guna mendukung pemulihan pasien yang optimal.",
+   "Sertifikasi & Pelatihan:",
+   "Convocation of Fellow of Indonesian Heart Association (FIHA) (2020)",
+   "ISE Standardization Echocardiography Online Course, Indonesian Society of Echocardiography (2021)",
+   "Basic PIKI (Interventional Cardiologist) Training, The Indonesian Society of Interventional Cardiology (ISIC), Jakarta (2021)",
+   "Endovascular Ablation Course: Endovenous Laser Ablation Using Slim-Type Radial Fibers, Junichi Utoh, MD, PhD, Kumamoto, Japan (2022)",
+   "Indonesian CMR Level 1 Course (SCMR Level 1 Accreditation), Indonesian Society of Cardiovascular Imaging Meeting (ISCI) (2023)",
+   "Keanggotaan Organisasi Profesi:",
+   "Member of the Indonesian Heart Association (IHA)",
+   "Member of Vascular Working Group, PERKI (Indonesian Heart Association)",
+   "Member of the Society for Cardiovascular Magnetic Resonance (SCMR) Journal Club",
+   "Member of the Society of Cardiovascular Computed Tomography (SCCT)",
+   "Member of the International College of Angiology (ICA)"
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "2024",
+   "Fellowship in Interventional Cardiology: Coronary and Peripheral Intervention, Cardiology, Internal Medicine, College of Medicine, Div of Cardiovascular Intervention and Research (CIRI): Korea University (KUMC), Guro Hospital, Seoul, ROK",
+   "2020",
+   "Convocation of Fellow of Indonesian Heart Association (FIHA)",
+   "2020",
+   "Cardiology and Vascular Department: Universitas Padjadjaran, Bandung",
+   "2013",
+   "Faculty of Medicine: Universitas Padjadjaran, Bandung"
+  ],
+  "riset": [
+   "ISE Standardization Echocardiography Course, Indonesian Society of Echocardiography (ISE), Jakarta",
+   "Endovascular Ablation Course, Junichi Utoh, MD Vascular Clinic, Kumamoto",
+   "Venovo, Lifestream, Covera, Product demonstration & Hands-on session, Vascular and Endovascular Surgery Symposium for Education and Learning (VESSEL), Seoul",
+   "Leipzig Interventional Course, LINC, Leipzig",
+   "Indonesian CMR Level 1 Course (SCMR Level 1 Accreditation), Indonesian Society of Cardiovascular Imaging Meeting (ISCI)",
+   "Interlock Detachable Coil + Direxion microcatheter, Vascular and Endovascular Surgery Symposium for Education and Learning (VESSEL), Seoul",
+   "Vessel Closure, Perclose Prostyle Hands-on Training Program, Vascular and Endovascular Surgery Symposium for Education and Learning (VESSEL), Seoul",
+   "HawkOne™ Directional Atherectomy Device with miniPADman, Vascular and Endovascular Surgery Symposium for Education and Learning (VESSEL), Seoul"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/11/dr.-Markz-Roland-Mulia-Pargomgom-Sinurat-SpJP-K-FIHA.jpg",
+  "foto_local": "2026__11__dr.-Markz-Roland-Mulia-Pargomgom-Sinurat-SpJP-K-FIHA.jpg"
+ },
+ "pasati-lintangella-id": {
+  "title": "dr. Rr. Pasati Lintangella, Sp.BTKV",
+  "keahlian": [],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Senin",
+    "15.30 - 20.30"
+   ],
+   [
+    "Rabu",
+    "15.30 - 20.30"
+   ],
+   [
+    "Jumat",
+    "15.30 - 20.30"
+   ]
+  ],
+  "profil": [
+   "dr. Rr. Pasati Lintangella, Sp.BTKV adalah dokter Spesialis Bedah Toraks, Kardiak, dan Vaskular yang memiliki kompetensi mendalam dalam menangani berbagai tindakan pembedahan jantung, paru, serta pembuluh darah. Layanan klinis beliau mencakup bedah jantung dewasa, bedah jantung anak, bedah toraks, hingga prosedur bedah vaskular dan endovaskular untuk mengatasi berbagai gangguan kardiovaskular kompleks.",
+   "Dengan keahlian yang mencakup pasien usia dewasa hingga pediatrik, dr. Rr. Pasati Lintangella berfokus pada pemberian solusi pembedahan yang presisi dan aman. Beliau berkomitmen memberikan penanganan medis yang komprehensif dan terukur sesuai dengan kebutuhan klinis setiap pasien.",
+   "Pengalaman Profesional:",
+   "Speaker at",
+   "When Rhythm Needs Surgery: Exploring the Role of the MAZE Procedure in AF",
+   "Instructor at",
+   "Basic WSD Insertion",
+   "Research Assistant at Adult Cardiac Surgery Department of National Cardiovascular Center Harapan Kita",
+   "Health Consultant at IPAS Indonesia",
+   "Speaker and Trainer – Interprofessional Education and Collaborative Practice on Healthcare Systems",
+   "Coordinator at Substancies and Monev Interprofessional Collaboration Training Program Nusantara Sehat, Ministry of Health, Republic of Indonesia"
+  ],
+  "profil_list": [
+   "CARES Cardiac and Vascular Excellence Scientific Update (2026)",
+   "CARES Cardiac and Vascular Excellence Scientific Update (2026)"
+  ],
+  "pendidikan": [
+   "2026",
+   "Cardiothoracic and Vascular Surgery Residency: Universitas Indonesia",
+   "2015",
+   "Medical Doctor: Medical Faculty Sultan Agung Islamic University",
+   "2013",
+   "Bachelor of Medical Science Major in Medical Doctor: Medical Faculty Sultan Agung Islamic University"
+  ],
+  "riset": [
+   "2025 – Bilateral internal mammary arteries as in situ vs composite in coronary artery bypass grafting: A systematic review and meta-analysis (PIT HBTKVI ke-15, Jawa Barat)",
+   "2024 – Heartware Ventricular Assisted Device versus HeartMate II versus HeartMate III in Advanced Heart Failure Patients: A systematic review and meta-analysis (SAGE Open Medicine)",
+   "2023 – Ablation Techniques for Atrial Fibrillation during Concomitant Cardiac Surgery: A Systematic Review and Network Meta-analysis (J. Clin Med)"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2026/11/dr.-Rr.-Pasati-Lintangella-Sp.BTKV_.jpg",
+  "foto_local": "2026__11__dr.-Rr.-Pasati-Lintangella-Sp.BTKV_.jpg"
+ },
+ "todung-silalahi-id": {
+  "title": "Dr. dr. Todung Donald Aposan Silalahi, Sp.PD-KKV, FINASIM, FICA, FAPSIC, FACC, FSCAI",
+  "keahlian": [
+   "Holter dan Pemantauan Jantung Prolongasi",
+   "Terapi Alat (Pacing, Defibrillator Kardioverter Implan (ICD))",
+   "Terapi Resinkronisasi Jantung (CRT)",
+   "PCI Kompleks (Rotablator, Sistem Atherektomi Orbital)",
+   "PCI Berkualitas Tinggi (Panduan IVUS/OCT)"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Rabu",
+    "08.00 - 12.00"
+   ],
+   [
+    "Kamis",
+    "08.00 - 12.00"
+   ]
+  ],
+  "profil": [
+   "Dr. dr. Todung Donald Aposan Silalahi, Sp.PD-KKV, FINASIM, FICA, FAPSIC adalah seorang Konsultan Kardiologi Intervensi yang telah menamatkan studi spesialisnya di Fakultas Kedokteran, Universitas Sumatera Utara. Kemudian beliau mengambil Program Pendidikan Dokter Spesialis II (Sp.2), Kardiologi, di FK-UI, Jakarta. Selain itu, beliau juga tergabung dalam Perhimpunan Dokter Spesialis Penyakit Dalam Indonesia (PAPDI).",
+   "Selain itu, Dokter Todung juga mengikuti program fellowship subspesialis kardiovaskular sebagai berikut:"
+  ],
+  "profil_list": [
+   "International Program in Interventional Cardiology and Peripheral",
+   "Fellow of Asian Pacific Society of Interventional Cardiology (FAPSIC)",
+   "Fellow of American College of Cardiology (FACC)",
+   "Intervention at Seoul National University Hospital, Korea",
+   "Fellow of the Society for Cardiovascular Angiography and Interventions (FSCAI)"
+  ],
+  "pendidikan": [
+   "1987",
+   "Medical Doctor Program, FK Universitas Sumatera Utara",
+   "2003",
+   "Specialist I (Sp.1), Internal Medicine, FK Universitas Sumatera Utara",
+   "2009",
+   "Specialist II (Sp.2), Cardiology, FK-UI, Jakarta",
+   "2011",
+   "International Program in Interventional Cardiology, Seoul National University Hospital, Korea",
+   "2016",
+   "PhD Program, FK-UI, Jakarta"
+  ],
+  "riset": [
+   "Abrupt Vessel Closured in Percutaneous Coronary Intervention in Patient with Type II Diabetes Mellitus and Chronic Kidney Disease. The 4th Asian TRI Seminar 2010, Jakarta",
+   "Penatalaksanaan Peripheral Artery Disease (PAD) pada Arteri Iliaka Komunis Kanan dengan Percutaneous Transluminal Angioplasty (PTA). KOPAPDI XV. 2012 Medan"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2024/09/Dr.-dr-Todung-Silalahi-SpPD-KKV-scaled.jpg",
+  "foto_local": null
+ },
+ "vienna-rossimarina-id": {
+  "title": "dr. Vienna Rossimarina, Sp.JP (K)",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Jantung",
+   "Holter dan Pemantauan Jantung",
+   "Angioplasti Koroner Transluminal Perkutan (PTCA)",
+   "Perawatan Intensif Kardiovaskular"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Senin",
+    "17.00 - 19.00"
+   ],
+   [
+    "Kamis",
+    "17.00 - 19.00"
+   ]
+  ],
+  "profil": [
+   "dr. Vienna Rossimarina, Sp.JP merupakan Konsultan dalam Kardiologi Intervensi & Perawatan Intensif Kardiovaskular yang menerima Gelar Spesialis Jantung dan Pembuluh Darah di Universitas Indonesia.",
+   "Dokter Vienna juga mengikuti berbagai jenis fellowship di beberapa negara seperti:"
+  ],
+  "profil_list": [
+   "Emergency and Intensive Cardiovascular Care Fellowship Program, Indonesian Intensive & Acute Cardiac Care (INAACC) – National Cardiovascular Center Harapan Kita (2019)",
+   "Interventional Cardiology Fellowship Program, Indonesian Society of Interventional Cardiology (ISIC) – National Cardiovascular Center Harapan Kita (2021)"
+  ],
+  "pendidikan": [
+   "2009",
+   "Medical Doctor, Faculty of Medicine, University of Indonesia",
+   "2015",
+   "Cardiologist, Faculty of Medicine, University of Indonesia",
+   "2019",
+   "Emergency and Intensive Cardiovascular Care Fellowship, INAACC – National Cardiovascular Center Harapan Kita",
+   "2021",
+   "Interventional Cardiology Fellowship, ISIC – National Cardiovascular Center Harapan Kita"
+  ],
+  "riset": [],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2024/09/dr.-Vienna-Rossimarina-Sp.JPK_-scaled.jpg",
+  "foto_local": null
+ },
+ "william-makdinata-id": {
+  "title": "dr. William Makdinata, Sp.BTKV, Subsp.VE (K), FIATCVS, FICS",
+  "keahlian": [
+   "Intervensi Perifer dan Vaskular",
+   "Pembedahan Jantung Kompleks",
+   "Pembedahan Paru",
+   "Pembedahan Jantung Bawaan (Koreksi Tetraologi Fallot dan TGA, Penutupan VSD, ASD, PDA)"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Senin",
+    "10.30 - 12.00"
+   ],
+   [
+    "Kamis",
+    "10.30 - 12.00"
+   ]
+  ],
+  "profil": [
+   "dr. William Makdinata, Sp.BTKV adalah seorang Dokter Spesialis Bedah Kardiotoraks dan Vaskular Konsultan Vaskular dan Endovaskular. Beliau menamatkan pendidikan Kedokteran Spesialis Bedah Toraks Kardiovaskular di Universitas Indonesia.",
+   "dr. William Makdinata merupakan anggota dari Perhimpunan Dokter Spesialis Bedah Toraks Kardiak dan Vaskular Indonesia."
+  ],
+  "profil_list": [],
+  "pendidikan": [
+   "2008",
+   "Medical Doctor, Faculty of Medicine, Trisakti University, Jakarta",
+   "2022",
+   "Cardiothoracic and Vascular Residency, Faculty of Medicine, University of Indonesia"
+  ],
+  "riset": [
+   "Aortic valve replacement with single strip autologous pericardium. The Thoracic and Cardiovascular Surgeon. 2023 Jun 15. doi: 10.1055/a-2111-1217",
+   "Co-culture of human cardiomyocyte and human amnion epithelial stem cells in amnion bilayer matrix for cardiomyogenesis. Cellular Therapy and Transplantation. 2022"
+  ],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2024/09/dr.-William-Makdinata-Sp.BTKV-1.jpeg",
+  "foto_local": null
+ },
+ "winda-azwani-id": {
+  "title": "Dr. dr. Winda Azwani Sp.A(K)",
+  "keahlian": [
+   "Pemeriksaan dan Konsultasi Kardiologi Neonatal & Pediatrik",
+   "Ekokardiografi Neonatal & Pediatrik untuk Skrining Jantung Bawaan"
+  ],
+  "lokasi": [
+   "Brawijaya Hospital",
+   "Saharjo"
+  ],
+  "jadwal": [
+   [
+    "Rabu",
+    "16.00 - 18.00"
+   ],
+   [
+    "Kamis",
+    "16.00 - 18.00"
+   ]
+  ],
+  "profil": [
+   "Dr. dr. Winda Azwani Sp.A(K), Subsp.Kardio adalah seorang Konsultan Jantung Anak dan menyandang gelar Doktor. Beliau berfokus pada diagnosis, pencegahan, dan penanganan berbagai penyakit yang berkaitan dengan jantung dan pembuluh darah pada bayi, anak-anak, dan remaja. Keahlian beliau mencakup penanganan kondisi seperti kelainan jantung bawaan, aritmia, hingga masalah tekanan darah pada anak. Dengan latar belakang pendidikan Doktor, dr. Winda berkomitmen untuk memberikan perawatan jantung anak yang sangat mendalam, akurat, and berbasis pada penelitian ilmiah terkini."
+  ],
+  "profil_list": [],
+  "pendidikan": [],
+  "riset": [],
+  "foto": "https://braveheart.co.id/wp-content/uploads/2024/09/dr.-Winda-Azwani-Sp.AK-tiny.jpg",
+  "foto_local": null
+ }
+}

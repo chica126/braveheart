@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chica126.github.io/braveheart/sitemap.xml
