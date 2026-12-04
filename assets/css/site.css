@@ -583,10 +583,9 @@ footer{background:var(--cream);padding:var(--s800) 0 var(--s400)}
 }
 @media (prefers-reduced-motion:reduce){.wa-float{animation:none}}
 
-/* ============ Award strip (hero) ============ */
-.award-strip{margin-top:var(--s600);display:grid;grid-template-columns:1fr 1fr;gap:var(--s600);align-items:center;padding:var(--s300) var(--s400);border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,0.7)}
+/* ============ Award strip (hero copy column) ============ */
+.award-strip{margin-top:var(--s200);display:grid;grid-template-columns:1fr 1fr;gap:var(--s400);align-items:center;max-width:520px;background:none;border:0;padding:0}
 .award-strip img{width:100%;height:auto;display:block}
-.award-strip + .stats{margin-top:var(--s300)}
 @media (max-width:640px){
-  .award-strip{grid-template-columns:1fr;gap:var(--s300);padding:var(--s200)}
+  .award-strip{gap:var(--s200);max-width:100%}
 }
