@@ -678,7 +678,7 @@ def build_home():
     home_arts = [a for a in ARTS if a["kind"] == "artikel"][:6]
     MICS = ("images/mics-cabg.jpg", WP + "2025/06/MICS-CABG-illustration-e1749718807156-1024x663.jpg")
     REHAB = ("images/cardiac-rehab.jpg", WP + "2025/12/Cardiac-Rehab-hero.jpg")
-    CATH = ("images/cathlab-saharjo.jpg", WP + "2025/10/New-Advanced-Technology.jpg")
+    CATH = ("images/cathlab-saharjo.jpg", None)  # foto asli dari Drive Norman, tanpa fallback ke web lama
     rep = {
         "{{DEFAULT_WA}}": E(DEFAULT_WA),
         "{{WA_SECOND}}": E(wa("Halo BraveHeart Care, saya ingin meminta second opinion terkait rencana tindakan jantung. Saya akan mengirim hasil pemeriksaan saya.")),
@@ -695,7 +695,7 @@ def build_home():
         "{{AWARDS}}": "\n".join('<figure class="award reveal-item"><div class="award-img">%s</div><figcaption><span class="title-4">%s</span><span class="caption-5 muted">%s</span></figcaption></figure>' % (img("images/" + f, t + ", " + s, w=600, h=900), E(t), E(s)) for f, t, s in AWARDS),
         "{{LOC_TABS}}": tabs, "{{LOC_PANELS}}": panels,
         "{{FAQ}}": faq_html(HOME_FAQ),
-        "{{IMG_CATHLAB}}": img(CATH[0], "Ruang Cathlab BraveHeart dengan layar pencitraan intravaskular", CATH[1], w=563, h=410),
+        "{{IMG_CATHLAB}}": img(CATH[0], "Ruang Cathlab BraveHeart Brawijaya Hospital Saharjo dengan sistem angiografi GE Discovery", CATH[1], w=1600, h=1195),
         "{{IMG_REHAB}}": img(REHAB[0], "Pasien menjalani latihan rehabilitasi jantung didampingi terapis", REHAB[1], w=1200, h=630),
         "{{IMG_MICS}}": img(MICS[0], "Ilustrasi bedah jantung minim sayatan (MICS)", MICS[1], w=1024, h=663),
     }
